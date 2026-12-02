@@ -3560,7 +3560,7 @@
     "zip_code": "",
     "latitude": 53.248706,
     "longitude": 10.407855,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://weiterbildung.hwk-bls.de/22,0,coursedetail.html?id=325817"
   },
   {
@@ -6594,43 +6594,6 @@
       1,
       2
     ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2026-12-01",
-    "end_date": "2027-06-11",
-    "start_date_note": "",
-    "duration_hours": 812,
-    "course_fee": 9210.0,
-    "course_fee_display": "9.210 €",
-    "exam_fee_scraped": 730.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": false
-    },
-    "city": "Chemnitz",
-    "street": "Limbacher Straße 195",
-    "zip_code": "09116",
-    "latitude": 50.8307235,
-    "longitude": 12.8727524,
-    "availability": "full",
-    "source_url": "https://www.hwk-chemnitz.de/weiterbildung/kurs/vorbereitungskurs-kraftfahrzeugtechnikermeister-teile-i-ii/#termin_259"
-  },
-  {
-    "chamber_slug": "hwk-chemnitz",
-    "chamber_name": "HWK Chemnitz",
-    "chamber_region": "Sachsen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
@@ -6952,43 +6915,6 @@
     "longitude": 12.8727524,
     "availability": "available",
     "source_url": "https://www.hwk-chemnitz.de/weiterbildung/kurs/vorbereitungskurs-maler-und-lackierermeister-teile-i-ii/#termin_1268"
-  },
-  {
-    "chamber_slug": "hwk-chemnitz",
-    "chamber_name": "HWK Chemnitz",
-    "chamber_region": "Sachsen",
-    "trade_slug": "maurer-und-betonbauer",
-    "trade_name": "Maurer und Betonbauer",
-    "title": "Maurer und Betonbauer (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2026-12-01",
-    "end_date": "2027-06-04",
-    "start_date_note": "",
-    "duration_hours": 808,
-    "course_fee": 8230.0,
-    "course_fee_display": "8.230 €",
-    "exam_fee_scraped": 730.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": false
-    },
-    "city": "Chemnitz",
-    "street": "Limbacher Straße 195",
-    "zip_code": "09116",
-    "latitude": 50.8307235,
-    "longitude": 12.8727524,
-    "availability": "available",
-    "source_url": "https://www.hwk-chemnitz.de/weiterbildung/kurs/vorbereitungskurs-maurer-und-betonbauermeister-teile-i-ii/#termin_1194"
   },
   {
     "chamber_slug": "hwk-chemnitz",
@@ -8021,7 +7947,7 @@
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
     "start_date": "2027-09-07",
-    "end_date": "2028-07-05",
+    "end_date": "2028-07-12",
     "start_date_note": "",
     "duration_hours": 390,
     "course_fee": 3270.0,
@@ -10505,43 +10431,6 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2026-12-01",
-    "end_date": "2027-07-30",
-    "start_date_note": "",
-    "duration_hours": 1076,
-    "course_fee": 10360.0,
-    "course_fee_display": "10.360 €",
-    "exam_fee_scraped": 730.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": false
-    },
-    "city": "Chemnitz",
-    "street": "Limbacher Straße 195",
-    "zip_code": "09116",
-    "latitude": 50.8307235,
-    "longitude": 12.8727524,
-    "availability": "full",
-    "source_url": "https://www.hwk-chemnitz.de/weiterbildung/kurs/vorbereitungskurs-zimmerermeister-teile-i-ii/#termin_765"
-  },
-  {
-    "chamber_slug": "hwk-chemnitz",
-    "chamber_name": "HWK Chemnitz",
-    "chamber_region": "Sachsen",
-    "trade_slug": "zimmerer",
-    "trade_name": "Zimmerer",
-    "title": "Zimmerer (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
     "start_date": "2027-10-04",
     "end_date": "2028-06-09",
     "start_date_note": "",
@@ -11138,8 +11027,8 @@
     "end_date": "2029-11-23",
     "start_date_note": "",
     "duration_hours": 900,
-    "course_fee": 4900.0,
-    "course_fee_display": "4.900 €",
+    "course_fee": 10220.0,
+    "course_fee_display": "10.220 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -13561,7 +13450,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-2"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-1"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13597,7 +13486,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-3"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-2"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13669,7 +13558,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-1"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-3"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13776,7 +13665,7 @@
     "zip_code": "44147",
     "latitude": 51.5206367,
     "longitude": 7.4529522,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teil-i/#termin-1"
   },
   {
@@ -13812,7 +13701,7 @@
     "zip_code": "44147",
     "latitude": 51.5206367,
     "longitude": 7.4529522,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teil-i/#termin-2"
   },
   {
@@ -17545,7 +17434,7 @@
     "zip_code": "01099",
     "latitude": 51.0833678,
     "longitude": 13.7677525,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.njumii.de/kurs-finden/kursdetails/kurs/ausbildereignung-nach-aevo-113928.html"
   },
   {
@@ -18771,6 +18660,42 @@
     "longitude": 13.7677525,
     "availability": "available",
     "source_url": "https://www.njumii.de/kurs-finden/kursdetails/kurs/gepruefter-fachmann-fuer-kaufmaennische-betriebsfuehrung-hwo-114165.html"
+  },
+  {
+    "chamber_slug": "hwk-dresden",
+    "chamber_name": "HWK Dresden",
+    "chamber_region": "Sachsen",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "trade_name": "Wirtschaft, Recht, Pädagogik",
+    "title": "Berufs- und Arbeitspädagogik (Teil IV)",
+    "parts": [
+      4
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": "2027-12-03",
+    "end_date": "2027-12-03",
+    "start_date_note": "",
+    "duration_hours": null,
+    "course_fee": 185.0,
+    "course_fee_display": "185 €",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 240.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "240 €",
+      "from_tariff": true
+    },
+    "city": "Dresden",
+    "street": "Am Lagerplatz 8",
+    "zip_code": "01099",
+    "latitude": 51.0833678,
+    "longitude": 13.7677525,
+    "availability": "available",
+    "source_url": "https://www.njumii.de/kurs-finden/kursdetails/kurs/auffrischung-ausbildereignung-rechtliche-grundlagen-sicher-beherrschen-238011.html"
   },
   {
     "chamber_slug": "hwk-dresden",
@@ -20754,7 +20679,7 @@
     "zip_code": "47443",
     "latitude": 51.4568395,
     "longitude": 6.6563395,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-duesseldorf.de/31,0,coursedetail.html?id=62425"
   },
   {
@@ -27708,11 +27633,11 @@
       "display": "680 €",
       "from_tariff": false
     },
-    "city": "Frankfurt (Oder)",
-    "street": "Spiekerstraße 11",
-    "zip_code": "15230",
-    "latitude": 52.3388204,
-    "longitude": 14.5470716,
+    "city": "Hennickendorf",
+    "street": "",
+    "zip_code": "",
+    "latitude": 52.1667755,
+    "longitude": 13.1045766,
     "availability": "available",
     "source_url": "https://www.weiterbildung-ostbrandenburg.de/lehrgang/meisterkurs-teile-i-und-ii-im-tischler-handwerk/#termin-2"
   },
@@ -27782,11 +27707,11 @@
       "display": "680 €",
       "from_tariff": false
     },
-    "city": "Frankfurt (Oder)",
-    "street": "Spiekerstraße 11",
-    "zip_code": "15230",
-    "latitude": 52.3388204,
-    "longitude": 14.5470716,
+    "city": "Hennickendorf",
+    "street": "",
+    "zip_code": "",
+    "latitude": 52.1667755,
+    "longitude": 13.1045766,
     "availability": "available",
     "source_url": "https://www.weiterbildung-ostbrandenburg.de/lehrgang/meisterkurs-teile-i-und-ii-im-tischler-handwerk/#termin-4"
   },
@@ -34234,7 +34159,7 @@
     "zip_code": "30827",
     "latitude": 52.4347317,
     "longitude": 9.5920065,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-hannover.de/23,0,coursedetail.html?id=78588"
   },
   {
@@ -38306,43 +38231,6 @@
     "chamber_slug": "hwk-kassel",
     "chamber_name": "HWK Kassel",
     "chamber_region": "Hessen",
-    "trade_slug": "modellbauer",
-    "trade_name": "Modellbauer",
-    "title": "Modellbauer (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-03-08",
-    "end_date": "2027-09-03",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 10427.0,
-    "course_fee_display": "10.427 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/modellbauermeister-in-teil-i-ii_104878"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
     "trade_slug": "tischler",
     "trade_name": "Tischler",
     "title": "Tischler (Teile I + II)",
@@ -38375,302 +38263,6 @@
     "longitude": 9.699491,
     "availability": "available",
     "source_url": "https://www.bbz-mitte.de/de/kursfinder/meistervorbereitungslehrgang-im-tischler-schreinerhandwerk"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-03-01",
-    "end_date": "2027-07-09",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 9612.0,
-    "course_fee_display": "9.612 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "full",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-06-07",
-    "end_date": "2027-11-05",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 9612.0,
-    "course_fee_display": "9.612 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-10-11",
-    "end_date": "2028-02-25",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 9612.0,
-    "course_fee_display": "9.612 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-02-28",
-    "end_date": "2028-07-14",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 10386.0,
-    "course_fee_display": "10.386 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-06-06",
-    "end_date": "2028-11-03",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 10386.0,
-    "course_fee_display": "10.386 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-10-16",
-    "end_date": "2029-03-02",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 10386.0,
-    "course_fee_display": "10.386 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2029-02-26",
-    "end_date": "2029-07-13",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 10386.0,
-    "course_fee_display": "10.386 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 730.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "730 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-im-tischlerhandwerk-teil-i-ii_104765"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-01-04",
-    "end_date": "2027-02-19",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 3900.0,
-    "course_fee_display": "3.900 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -38923,43 +38515,6 @@
     "longitude": 9.498614,
     "availability": "available",
     "source_url": "https://www.bz-kassel.de/bildungsangebot/kaufmaennisches-fachwissen-und-management/kursdetail/kurs-1734"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-04-05",
-    "end_date": "2027-05-26",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 3900.0,
-    "course_fee_display": "3.900 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -39248,43 +38803,6 @@
     "longitude": 8.7666044,
     "availability": "available",
     "source_url": "https://www.bbz-marburg.de/kurs/mv-iii-tz/"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-08-09",
-    "end_date": "2027-10-01",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 3900.0,
-    "course_fee_display": "3.900 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -39652,43 +39170,6 @@
     "chamber_region": "Hessen",
     "trade_slug": "allgemein-teil-iii-iv",
     "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-01-03",
-    "end_date": "2028-02-18",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 4235.0,
-    "course_fee_display": "4.235 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
     "title": "Wirtschaft und Recht (Teil III)",
     "parts": [
       3
@@ -39905,43 +39386,6 @@
     "chamber_region": "Hessen",
     "trade_slug": "allgemein-teil-iii-iv",
     "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-04-03",
-    "end_date": "2028-05-24",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 4235.0,
-    "course_fee_display": "4.235 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
     "title": "Wirtschaft und Recht (Teil III)",
     "parts": [
       3
@@ -40079,43 +39523,6 @@
     "longitude": 8.7666044,
     "availability": "available",
     "source_url": "https://www.bbz-marburg.de/kurs/mv-iii-tz/"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-08-14",
-    "end_date": "2028-10-06",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 4235.0,
-    "course_fee_display": "4.235 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -40303,43 +39710,6 @@
     "chamber_region": "Hessen",
     "trade_slug": "allgemein-teil-iii-iv",
     "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2029-01-02",
-    "end_date": "2029-02-16",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 4235.0,
-    "course_fee_display": "4.235 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 490.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "490 €",
-      "from_tariff": true
-    },
-    "city": "Bad Wildungen",
-    "street": "Auf der Roten Erde 9",
-    "zip_code": "34537",
-    "latitude": 51.1300434,
-    "longitude": 9.1225344,
-    "availability": "available",
-    "source_url": "https://veranstaltung.holzfachschule.de/seminar/vorbereitungslehrgang-auf-die-meisterpruefung-teil-iii-iv_104853"
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "chamber_name": "HWK Kassel",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
     "title": "Berufs- und Arbeitspädagogik (Teil IV)",
     "parts": [
       4
@@ -40491,8 +39861,8 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2027-08-10",
-    "end_date": "2027-10-01",
+    "start_date": "2027-08-03",
+    "end_date": "2027-09-24",
     "start_date_note": "",
     "duration_hours": null,
     "course_fee": 3990.0,
@@ -40718,8 +40088,8 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2028-08-15",
-    "end_date": "2028-10-06",
+    "start_date": "2028-08-01",
+    "end_date": "2028-09-22",
     "start_date_note": "",
     "duration_hours": null,
     "course_fee": 3990.0,
@@ -43445,7 +42815,7 @@
     "latitude": 50.3603382,
     "longitude": 7.5844202,
     "availability": "available",
-    "source_url": "https://www.hwk-koblenz.de/kurse/teile-iii-und-iv-crashkurs-52,0,coursedetail.html?id=115519&search-onr=52&img=11"
+    "source_url": "https://www.hwk-koblenz.de/kurse/teile-iii-und-iv-crashkurs-52,0,coursedetail.html?id=115519&search-onr=52&img=12"
   },
   {
     "chamber_slug": "hwk-koblenz",
@@ -43482,7 +42852,7 @@
     "latitude": 50.1524067,
     "longitude": 7.1673054,
     "availability": "available",
-    "source_url": "https://www.hwk-koblenz.de/kurse/teile-iii-und-iv-crashkurs-52,0,coursedetail.html?id=115528&search-onr=52&img=12"
+    "source_url": "https://www.hwk-koblenz.de/kurse/teile-iii-und-iv-crashkurs-52,0,coursedetail.html?id=115528&search-onr=52&img=11"
   },
   {
     "chamber_slug": "hwk-koblenz",
@@ -55389,7 +54759,7 @@
     "zip_code": "",
     "latitude": 52.1314783,
     "longitude": 11.6400789,
-    "availability": "unknown",
+    "availability": "full",
     "source_url": "https://www.hwk-magdeburg.de/16,0,coursedetail.html?id=50304"
   },
   {
@@ -60010,13 +59380,13 @@
     "duration_hours": 340,
     "course_fee": 2865.0,
     "course_fee_display": "2.865 €",
-    "exam_fee_scraped": 312.0,
+    "exam_fee_scraped": 330.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 312.0,
+      "fee": 330.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "312 €",
+      "display": "330 €",
       "from_tariff": false
     },
     "city": "Mühldorf",
@@ -60024,7 +59394,7 @@
     "zip_code": "84453",
     "latitude": 48.2462844,
     "longitude": 12.5306834,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1217902"
   },
   {
@@ -60207,7 +59577,7 @@
     "zip_code": "81671",
     "latitude": 48.1282296,
     "longitude": 11.6098462,
-    "availability": "full",
+    "availability": "available",
     "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1229542"
   },
   {
@@ -60593,43 +59963,6 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2027-05-03",
-    "end_date": "2027-06-28",
-    "start_date_note": "",
-    "duration_hours": 340,
-    "course_fee": 2865.0,
-    "course_fee_display": "2.865 €",
-    "exam_fee_scraped": 312.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 312.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "312 €",
-      "from_tariff": false
-    },
-    "city": "Mühldorf",
-    "street": "Töginger Straße 49",
-    "zip_code": "84453",
-    "latitude": 48.2462844,
-    "longitude": 12.5306834,
-    "availability": "available",
-    "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1217908"
-  },
-  {
-    "chamber_slug": "hwk-muenchen-und-oberbayern",
-    "chamber_name": "HWK für München und Oberbayern",
-    "chamber_region": "Bayern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
     "start_date": "2027-05-31",
     "end_date": "2027-07-30",
     "start_date_note": "",
@@ -60895,13 +60228,13 @@
     "duration_hours": 340,
     "course_fee": 2865.0,
     "course_fee_display": "2.865 €",
-    "exam_fee_scraped": 312.0,
+    "exam_fee_scraped": 330.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 312.0,
+      "fee": 330.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "312 €",
+      "display": "330 €",
       "from_tariff": false
     },
     "city": "Mühldorf",
@@ -61059,43 +60392,6 @@
     "longitude": 11.4306481,
     "availability": "available",
     "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1216029"
-  },
-  {
-    "chamber_slug": "hwk-muenchen-und-oberbayern",
-    "chamber_name": "HWK für München und Oberbayern",
-    "chamber_region": "Bayern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-01-10",
-    "end_date": "2028-03-03",
-    "start_date_note": "",
-    "duration_hours": 340,
-    "course_fee": 2865.0,
-    "course_fee_display": "2.865 €",
-    "exam_fee_scraped": 312.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 312.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "312 €",
-      "from_tariff": false
-    },
-    "city": "Mühldorf",
-    "street": "Töginger Straße 49",
-    "zip_code": "84453",
-    "latitude": 48.2462844,
-    "longitude": 12.5306834,
-    "availability": "available",
-    "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1228920"
   },
   {
     "chamber_slug": "hwk-muenchen-und-oberbayern",
@@ -61332,43 +60628,6 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2028-05-15",
-    "end_date": "2028-07-10",
-    "start_date_note": "",
-    "duration_hours": 340,
-    "course_fee": 2865.0,
-    "course_fee_display": "2.865 €",
-    "exam_fee_scraped": 312.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 312.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "312 €",
-      "from_tariff": false
-    },
-    "city": "Mühldorf",
-    "street": "Töginger Straße 49",
-    "zip_code": "84453",
-    "latitude": 48.2462844,
-    "longitude": 12.5306834,
-    "availability": "available",
-    "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1228926"
-  },
-  {
-    "chamber_slug": "hwk-muenchen-und-oberbayern",
-    "chamber_name": "HWK für München und Oberbayern",
-    "chamber_region": "Bayern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
     "start_date": "2028-05-29",
     "end_date": "2028-07-28",
     "start_date_note": "",
@@ -61539,43 +60798,6 @@
     "longitude": 11.4306481,
     "availability": "available",
     "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1216049"
-  },
-  {
-    "chamber_slug": "hwk-muenchen-und-oberbayern",
-    "chamber_name": "HWK für München und Oberbayern",
-    "chamber_region": "Bayern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-09-18",
-    "end_date": "2028-11-13",
-    "start_date_note": "",
-    "duration_hours": 340,
-    "course_fee": 2865.0,
-    "course_fee_display": "2.865 €",
-    "exam_fee_scraped": 312.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 312.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "312 €",
-      "from_tariff": false
-    },
-    "city": "Mühldorf",
-    "street": "Töginger Straße 49",
-    "zip_code": "84453",
-    "latitude": 48.2462844,
-    "longitude": 12.5306834,
-    "availability": "available",
-    "source_url": "https://www.hwk-muenchen.de/74,0,coursedetail.html?id=1228932"
   },
   {
     "chamber_slug": "hwk-muenchen-und-oberbayern",
@@ -62739,11 +61961,11 @@
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
     "start_date": "2028-01-17",
-    "end_date": "2028-12-18",
+    "end_date": "2029-02-12",
     "start_date_note": "",
     "duration_hours": null,
-    "course_fee": 5395.0,
-    "course_fee_display": "5.395 €",
+    "course_fee": 7295.0,
+    "course_fee_display": "7.295 €",
     "exam_fee_scraped": 1060.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -62759,7 +61981,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/friseur-meisterschule-teile-i-und-ii-teilzeit-94175#termin-2"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/friseur-meisterschule-teile-i-und-ii-teilzeit-106472#termin-1"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -64424,7 +63646,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-1"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-1"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -64535,7 +63757,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-2"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-2"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -64757,7 +63979,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-3"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-3"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -64831,7 +64053,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-4"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-4"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -65090,7 +64312,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-5"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-5"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -65164,7 +64386,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-6"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-6"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -65275,7 +64497,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-7"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-7"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -65473,6 +64695,43 @@
       3,
       4
     ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": "2028-08-15",
+    "end_date": "2029-08-23",
+    "start_date_note": "",
+    "duration_hours": null,
+    "course_fee": 3459.0,
+    "course_fee_display": "3.459 €",
+    "exam_fee_scraped": 500.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 500.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "500 €",
+      "from_tariff": false
+    },
+    "city": "Münster",
+    "street": "Albrecht-Thaer-Straße 9",
+    "zip_code": "48147",
+    "latitude": 51.9830337,
+    "longitude": 7.6358696,
+    "availability": "available",
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teile-iv-iii-onlineunterricht-teilzeit-100811#termin-2"
+  },
+  {
+    "chamber_slug": "hwk-muenster",
+    "chamber_name": "HWK Münster",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "trade_name": "Wirtschaft, Recht, Pädagogik",
+    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
+    "parts": [
+      3,
+      4
+    ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
@@ -65645,7 +64904,7 @@
     "latitude": 51.9830337,
     "longitude": 7.6358696,
     "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-frau-meisterschule-teil-iv-iii-teilzeit-92291#termin-8"
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teil-iv-iii-teilzeit-92291#termin-8"
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -66012,7 +65271,7 @@
     "zip_code": "94315",
     "latitude": 48.8708639,
     "longitude": 12.5760232,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwkno.de/76,0,coursedetail.html?id=1014092"
   },
   {
@@ -67291,8 +66550,8 @@
     "end_date": "2027-10-08",
     "start_date_note": "",
     "duration_hours": 800,
-    "course_fee": 8300.0,
-    "course_fee_display": "8.300 €",
+    "course_fee": 8400.0,
+    "course_fee_display": "8.400 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -72690,7 +71949,7 @@
     "zip_code": "93413",
     "latitude": 49.2086425,
     "longitude": 12.4925217,
-    "availability": "unknown",
+    "availability": "full",
     "source_url": "https://www.hwkno.de/76,0,coursedetail.html?id=1018932"
   },
   {
@@ -92208,8 +91467,8 @@
     "end_date": "2027-12-08",
     "start_date_note": "",
     "duration_hours": 630,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 7435.0,
+    "course_fee_display": "7.435 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -92224,7 +91483,7 @@
     "zip_code": "33613",
     "latitude": 52.0325564,
     "longitude": 8.5354738,
-    "availability": "unknown",
+    "availability": "full",
     "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=132265"
   },
   {
@@ -92588,7 +91847,7 @@
     "zip_code": "33613",
     "latitude": 52.0325564,
     "longitude": 8.5354738,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=134505"
   },
   {
@@ -93858,7 +93117,7 @@
     "latitude": 49.4760852,
     "longitude": 8.4080881,
     "availability": "available",
-    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=104969&search-onr=51&img=6"
+    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=104969&search-onr=51&img=5"
   },
   {
     "chamber_slug": "hwk-pfalz",
@@ -93895,7 +93154,7 @@
     "latitude": 49.444007,
     "longitude": 7.7687411,
     "availability": "available",
-    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=105601&search-onr=51&img=4"
+    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=105601&search-onr=51&img=6"
   },
   {
     "chamber_slug": "hwk-pfalz",
@@ -93932,7 +93191,7 @@
     "latitude": 49.2117701,
     "longitude": 8.1271493,
     "availability": "available",
-    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=105611&search-onr=51&img=5"
+    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=105611&search-onr=51&img=4"
   },
   {
     "chamber_slug": "hwk-pfalz",
@@ -97442,42 +96701,6 @@
     "longitude": 8.65682,
     "availability": "available",
     "source_url": "https://portal.hwk-rhein-main.de/seminar/ml-99hv/"
-  },
-  {
-    "chamber_slug": "hwk-rhein-main",
-    "chamber_name": "HWK Frankfurt-Rhein-Main",
-    "chamber_region": "Hessen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht (Teil III)",
-    "parts": [
-      3
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-01-13",
-    "end_date": "2027-03-05",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 2320.0,
-    "course_fee_display": "2.320 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 340.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "340 €",
-      "from_tariff": true
-    },
-    "city": "Frankfurt am Main",
-    "street": "Schönstraße 21",
-    "zip_code": "60327",
-    "latitude": 50.1013705,
-    "longitude": 8.65682,
-    "availability": "available",
-    "source_url": "https://portal.hwk-rhein-main.de/seminar/ml-99vz/"
   },
   {
     "chamber_slug": "hwk-rhein-main",
@@ -102457,14 +101680,14 @@
     "duration_hours": 504,
     "course_fee": 4400.0,
     "course_fee_display": "4.400 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -102494,14 +101717,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -102531,21 +101754,21 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
     "zip_code": "87435",
     "latitude": 47.7174731,
     "longitude": 10.3185888,
-    "availability": "unknown",
+    "availability": "full",
     "source_url": "https://www.bildungschwaben.de/3711,0,coursedetail.html?id=378342"
   },
   {
@@ -102568,14 +101791,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -102605,14 +101828,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -102642,14 +101865,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -102679,14 +101902,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -102716,14 +101939,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -102753,14 +101976,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -102790,14 +102013,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -102827,14 +102050,14 @@
     "duration_hours": 1360,
     "course_fee": 8300.0,
     "course_fee_display": "8.300 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -102901,14 +102124,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -102938,14 +102161,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -102975,14 +102198,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -103012,14 +102235,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -103049,14 +102272,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -103086,14 +102309,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Augsburg",
     "street": "Siebentischstraße 54",
@@ -103123,14 +102346,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -103160,14 +102383,14 @@
     "duration_hours": 1430,
     "course_fee": 9000.0,
     "course_fee_display": "9.000 €",
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
       "fee": 500.0,
       "fee_max": null,
       "qualifier": "",
       "display": "500 €",
-      "from_tariff": false
+      "from_tariff": true
     },
     "city": "Kempten",
     "street": "Kotterner Straße 39",
@@ -113129,7 +112352,7 @@
     "latitude": 49.775426,
     "longitude": 6.6804464,
     "availability": "available",
-    "source_url": "https://www.hwk-trier.de/kurse/teil-i-kfz-techniker-54,0,coursedetail.html?id=60505&search-onr=54&img=2"
+    "source_url": "https://www.hwk-trier.de/kurse/teil-i-kfz-techniker-54,0,coursedetail.html?id=60505&search-onr=54&img=1"
   },
   {
     "chamber_slug": "hwk-trier",
@@ -113165,7 +112388,7 @@
     "latitude": 49.775426,
     "longitude": 6.6804464,
     "availability": "available",
-    "source_url": "https://www.hwk-trier.de/kurse/teil-ii-kfz-techniker-54,0,coursedetail.html?id=60511&search-onr=54&img=1"
+    "source_url": "https://www.hwk-trier.de/kurse/teil-ii-kfz-techniker-54,0,coursedetail.html?id=60511&search-onr=54&img=2"
   },
   {
     "chamber_slug": "hwk-trier",
@@ -118008,7 +117231,7 @@
     "zip_code": "35576",
     "latitude": 50.5548159,
     "longitude": 8.4921662,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-wiesbaden.de/kurse/meistervorbereitung-im-friseurhandwerk-teile-i-ii-vollzeit-44,0,coursedetail.html?id=121726&search-onr=44&img=2"
   },
   {
