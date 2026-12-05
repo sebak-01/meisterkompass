@@ -1,15 +1,5 @@
 [
   {
-    "chamber_slug": "hwk-suedthueringen-suhl",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      1
-    ],
-    "fee": 4250.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-dresden",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -6002,6 +5992,16 @@
     ],
     "fee": 8920.0,
     "exam_fee_scraped": 730.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-suedthueringen-suhl",
+    "trade_slug": "kfz-techniker",
+    "parts": [
+      1
+    ],
+    "fee": 4425.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
