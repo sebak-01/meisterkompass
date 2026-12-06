@@ -4909,6 +4909,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-magdeburg",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 7949.0,
+    "exam_fee_scraped": 855.0,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-rhein-main",
     "trade_slug": "fahrzeuglackierer",
     "parts": [
@@ -6914,17 +6925,6 @@
     ],
     "fee": 11900.0,
     "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-magdeburg",
-    "trade_slug": "elektrotechniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7949.0,
-    "exam_fee_scraped": 855.0,
     "is_generic": false
   },
   {
