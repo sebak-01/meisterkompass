@@ -1,26 +1,5 @@
 [
   {
-    "chamber_slug": "hwk-dresden",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2480.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-suedthueringen-suhl",
-    "trade_slug": "friseur",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 6390.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-frankfurt-oder-ostbrandenburg",
     "trade_slug": "tischler",
     "parts": [
@@ -82,6 +61,17 @@
     ],
     "fee": 8594.0,
     "exam_fee_scraped": 1700.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-duesseldorf",
+    "trade_slug": "maurer-und-betonbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9063.0,
+    "exam_fee_scraped": 1850.0,
     "is_generic": false
   },
   {
@@ -193,19 +183,6 @@
   },
   {
     "chamber_slug": "hwk-rhein-main",
-    "trade_slug": "backer",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 4990.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-rhein-main",
     "trade_slug": "fleischer",
     "parts": [
       1,
@@ -276,6 +253,16 @@
     ],
     "fee": 750.0,
     "exam_fee_scraped": 239.0,
+    "is_generic": true
+  },
+  {
+    "chamber_slug": "hwk-dresden",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2580.0,
+    "exam_fee_scraped": null,
     "is_generic": true
   },
   {
@@ -421,16 +408,6 @@
       3
     ],
     "fee": 1800.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-braunschweig-lueneburg-stade",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      4
-    ],
-    "fee": 800.0,
     "exam_fee_scraped": null,
     "is_generic": true
   },
@@ -637,16 +614,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 1690.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -749,6 +716,16 @@
     "is_generic": true
   },
   {
+    "chamber_slug": "hwk-hamburg",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      4
+    ],
+    "fee": 875.0,
+    "exam_fee_scraped": 225.0,
+    "is_generic": true
+  },
+  {
     "chamber_slug": "hwk-mannheim",
     "trade_slug": "maler-und-lackierer",
     "parts": [
@@ -758,6 +735,16 @@
     "fee": 10500.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2750.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-duesseldorf",
@@ -1105,16 +1092,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-bremen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      4
-    ],
-    "fee": 1050.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-flensburg",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -1136,16 +1113,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      4
-    ],
-    "fee": 685.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-niederbayern-oberpfalz",
     "trade_slug": "ofen-und-luftheizungsbauer",
     "parts": [
@@ -1155,16 +1122,6 @@
     "fee": 7310.0,
     "exam_fee_scraped": null,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-berlin",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2100.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-koeln",
@@ -1184,6 +1141,16 @@
       4
     ],
     "fee": 2990.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
+    "chamber_slug": "hwk-braunschweig-lueneburg-stade",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      4
+    ],
+    "fee": 800.0,
     "exam_fee_scraped": null,
     "is_generic": true
   },
@@ -1314,6 +1281,16 @@
     "is_generic": true
   },
   {
+    "chamber_slug": "hwk-saarland",
+    "trade_slug": "dachdecker",
+    "parts": [
+      1
+    ],
+    "fee": 4460.0,
+    "exam_fee_scraped": 990.0,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-magdeburg",
     "trade_slug": "friseur",
     "parts": [
@@ -1333,16 +1310,6 @@
     "fee": 895.0,
     "exam_fee_scraped": null,
     "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "trade_slug": "dachdecker",
-    "parts": [
-      1
-    ],
-    "fee": 4460.0,
-    "exam_fee_scraped": 990.0,
-    "is_generic": false
   },
   {
     "chamber_slug": "hwk-wiesbaden",
@@ -1440,28 +1407,6 @@
       4
     ],
     "fee": 7480.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "feinwerkmechaniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10700.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "metallbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10700.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -1571,17 +1516,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-schwaben",
-    "trade_slug": "backer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 4400.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-berlin",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -1640,17 +1574,6 @@
       2
     ],
     "fee": 6500.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "maler-und-lackierer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7100.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -1731,13 +1654,13 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-hamburg",
+    "chamber_slug": "hwk-bremen",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
       4
     ],
-    "fee": 875.0,
-    "exam_fee_scraped": 225.0,
+    "fee": 1050.0,
+    "exam_fee_scraped": null,
     "is_generic": true
   },
   {
@@ -1760,6 +1683,17 @@
     ],
     "fee": 4490.0,
     "exam_fee_scraped": 1425.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "maler-und-lackierer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 7120.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -1947,16 +1881,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2750.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-koblenz",
     "trade_slug": "metallbauer",
     "parts": [
@@ -2021,6 +1945,16 @@
     "fee": 8400.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-berlin",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2100.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -2089,17 +2023,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "zimmerer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10700.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-potsdam",
     "trade_slug": "maler-und-lackierer",
     "parts": [
@@ -2163,17 +2086,6 @@
     "fee": 2750.0,
     "exam_fee_scraped": null,
     "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "friseur",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 6700.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
   },
   {
     "chamber_slug": "hwk-suedwestfalen",
@@ -2481,6 +2393,16 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      4
+    ],
+    "fee": 685.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
     "chamber_slug": "hwk-unterfranken",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -2573,6 +2495,45 @@
     ],
     "fee": 7500.0,
     "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "trade_slug": "feinwerkmechaniker",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 6070.0,
+    "exam_fee_scraped": 1790.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 4620.0,
+    "exam_fee_scraped": 1790.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "trade_slug": "metallbauer",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 6070.0,
+    "exam_fee_scraped": 1790.0,
     "is_generic": false
   },
   {
@@ -2697,6 +2658,16 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-pfalz",
+    "trade_slug": "land-und-baumaschinenmechatroniker",
+    "parts": [
+      1
+    ],
+    "fee": 6300.0,
+    "exam_fee_scraped": 1100.0,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-niederbayern-oberpfalz",
     "trade_slug": "fahrzeuglackierer",
     "parts": [
@@ -2704,17 +2675,6 @@
       2
     ],
     "fee": 7130.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "maurer-und-betonbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9900.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -3005,17 +2965,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "land-und-baumaschinenmechatroniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10500.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-pfalz",
     "trade_slug": "informationstechniker",
     "parts": [
@@ -3092,17 +3041,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-duesseldorf",
-    "trade_slug": "maurer-und-betonbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9063.0,
-    "exam_fee_scraped": 1850.0,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-frankfurt-oder-ostbrandenburg",
     "trade_slug": "kosmetiker",
     "parts": [
@@ -3154,17 +3092,6 @@
       2
     ],
     "fee": 6700.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9930.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -3460,6 +3387,19 @@
       2
     ],
     "fee": 4200.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-rhein-main",
+    "trade_slug": "backer",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 4990.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -4646,6 +4586,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-koblenz",
+    "trade_slug": "edelsteinschleifer-und-graveur",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 2850.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-mittelfranken",
     "trade_slug": "feinwerkmechaniker",
     "parts": [
@@ -5006,6 +4957,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-bremen",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9500.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-dresden",
     "trade_slug": "rollladen-und-sonnenschutztechniker",
     "parts": [
@@ -5208,17 +5170,6 @@
     ],
     "fee": 10591.0,
     "exam_fee_scraped": 1310.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "elektrotechniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 11900.0,
-    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -5499,6 +5450,17 @@
     ],
     "fee": 2415.0,
     "exam_fee_scraped": 810.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-bremen",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9800.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -5818,6 +5780,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-koblenz",
+    "trade_slug": "gold-und-silberschmiede",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 2950.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-reutlingen",
     "trade_slug": "elektrotechniker",
     "parts": [
@@ -5928,17 +5901,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "tischler",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 8500.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-schwerin",
     "trade_slug": "elektrotechniker",
     "parts": [
@@ -6023,17 +5985,6 @@
     ],
     "fee": 14040.0,
     "exam_fee_scraped": 1400.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "trade_slug": "fliesen-platten-und-mosaikleger",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7900.0,
-    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -7015,19 +6966,6 @@
   },
   {
     "chamber_slug": "hwk-saarland",
-    "trade_slug": "feinwerkmechaniker",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 6070.0,
-    "exam_fee_scraped": 1790.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-saarland",
     "trade_slug": "friseur",
     "parts": [
       1,
@@ -7037,32 +6975,6 @@
     ],
     "fee": 3370.0,
     "exam_fee_scraped": 1790.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 4620.0,
-    "exam_fee_scraped": 1790.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 3950.0,
-    "exam_fee_scraped": 1400.0,
     "is_generic": false
   },
   {
@@ -7086,19 +6998,6 @@
     ],
     "fee": 5550.0,
     "exam_fee_scraped": 1650.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "trade_slug": "metallbauer",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 6070.0,
-    "exam_fee_scraped": 1790.0,
     "is_generic": false
   },
   {
@@ -7559,6 +7458,32 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-saarland",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 6040.0,
+    "exam_fee_scraped": 1790.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "trade_slug": "kfz-techniker",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 3950.0,
+    "exam_fee_scraped": 1400.0,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-karlsruhe",
     "trade_slug": "elektrotechniker",
     "parts": [
@@ -7772,6 +7697,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-suedthueringen-suhl",
+    "trade_slug": "friseur",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 6390.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-chemnitz",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -7813,6 +7749,16 @@
     "fee": 9980.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 1690.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-karlsruhe",
@@ -7871,27 +7817,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-pfalz",
-    "trade_slug": "land-und-baumaschinenmechatroniker",
-    "parts": [
-      1
-    ],
-    "fee": 6100.0,
-    "exam_fee_scraped": 1100.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-bremen",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 8100.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-flensburg",
     "trade_slug": "friseur",
     "parts": [
@@ -7937,16 +7862,14 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-saarland",
-    "trade_slug": "elektrotechniker",
+    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
+    "trade_slug": "tischler",
     "parts": [
       1,
-      2,
-      3,
-      4
+      2
     ],
-    "fee": 6040.0,
-    "exam_fee_scraped": 1790.0,
+    "fee": 6700.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -7961,6 +7884,28 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
+    "trade_slug": "maurer-und-betonbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8890.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
+    "trade_slug": "zimmerer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9025.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-halle-saale",
     "trade_slug": "installateur-und-heizungsbauer",
     "parts": [
@@ -7968,6 +7913,17 @@
       2
     ],
     "fee": 10660.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 10990.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
