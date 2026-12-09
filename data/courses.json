@@ -2897,7 +2897,7 @@
     "zip_code": "38114",
     "latitude": 52.2850901,
     "longitude": 10.5199812,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://weiterbildung.hwk-bls.de/22,0,coursedetail.html?id=318336"
   },
   {
@@ -4404,6 +4404,43 @@
       1,
       2
     ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": "2028-08-14",
+    "end_date": "2029-03-16",
+    "start_date_note": "",
+    "duration_hours": 1000,
+    "course_fee": 9800.0,
+    "course_fee_display": "9.800 €",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1170.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.170 €",
+      "from_tariff": true
+    },
+    "city": "Bremen",
+    "street": "Schongauerstr. 2",
+    "zip_code": "28219",
+    "latitude": 53.0979216,
+    "longitude": 8.7803106,
+    "availability": "available",
+    "source_url": "https://www.handwerkbremen.de/service-center/kurse-und-seminare#/vorlage/MVK/218705?kurs=79838"
+  },
+  {
+    "chamber_slug": "hwk-bremen",
+    "chamber_name": "HWK Bremen",
+    "chamber_region": "Bremen",
+    "trade_slug": "elektrotechniker",
+    "trade_name": "Elektrotechniker",
+    "title": "Elektrotechniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
@@ -4429,43 +4466,6 @@
     "longitude": 8.7803106,
     "availability": "available",
     "source_url": "https://www.handwerkbremen.de/service-center/kurse-und-seminare#/vorlage/MVK/209080?kurs=79839"
-  },
-  {
-    "chamber_slug": "hwk-bremen",
-    "chamber_name": "HWK Bremen",
-    "chamber_region": "Bremen",
-    "trade_slug": "elektrotechniker",
-    "trade_name": "Elektrotechniker",
-    "title": "Elektrotechniker (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": null,
-    "end_date": null,
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": null,
-    "course_fee_display": "—",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1170.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.170 €",
-      "from_tariff": true
-    },
-    "city": "Bremen",
-    "street": "Schongauerstr. 2",
-    "zip_code": "28219",
-    "latitude": 53.0979216,
-    "longitude": 8.7803106,
-    "availability": "unknown",
-    "source_url": "https://www.handwerkbremen.de/meister-in/meisterkurse/meisterkurs-elektrotechnik-vollzeit"
   },
   {
     "chamber_slug": "hwk-bremen",
@@ -4956,8 +4956,8 @@
     "end_date": "2029-11-24",
     "start_date_note": "",
     "duration_hours": 400,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 6900.0,
+    "course_fee_display": "6.900 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -13043,7 +13043,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/augenoptiker-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-1"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/augenoptiker-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-2"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13117,7 +13117,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "unknown",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/augenoptiker-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-2"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/augenoptiker-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-1"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13167,31 +13167,31 @@
       1,
       2
     ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
+    "format": "part_time",
+    "format_display": "Teilzeit",
     "teaching_mode": "online",
-    "start_date": "2027-02-01",
-    "end_date": "2027-10-08",
+    "start_date": null,
+    "end_date": null,
     "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": null,
-    "course_fee_display": "—",
-    "exam_fee_scraped": null,
+    "duration_hours": 1224,
+    "course_fee": 10185.0,
+    "course_fee_display": "10.185 €",
+    "exam_fee_scraped": 1398.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 720.0,
+      "fee": 1398.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "720 €",
-      "from_tariff": true
+      "display": "1.398 €",
+      "from_tariff": false
     },
     "city": "Dortmund",
     "street": "Schützenstraße 32-34",
     "zip_code": "44147",
     "latitude": 51.5206367,
     "longitude": 7.4529522,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/elektrotechniker-in-vollzeitlehrgangschwerpunkt-energie-und-gebaeudetechnikmeistervorbereitung-teile-i-und-ii/"
+    "availability": "waitlist",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/elektrotechniker-in-teilzeitlehrgang-schwerpunkt-energie-und-gebaeudetechnik-meistervorbereitung-teile-i-und-ii/#termin-1"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13204,11 +13204,11 @@
       1,
       2
     ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
+    "format": "full_time",
+    "format_display": "Vollzeit",
     "teaching_mode": "online",
-    "start_date": "2027-10-11",
-    "end_date": "2029-11-21",
+    "start_date": null,
+    "end_date": null,
     "start_date_note": "",
     "duration_hours": null,
     "course_fee": null,
@@ -13216,10 +13216,10 @@
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 720.0,
+      "fee": 1398.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "720 €",
+      "display": "1.398 €",
       "from_tariff": true
     },
     "city": "Dortmund",
@@ -13228,7 +13228,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "unknown",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/elektrotechniker-in-teilzeitlehrgang-schwerpunkt-energie-und-gebaeudetechnik-meistervorbereitung-teile-i-und-ii/"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/elektrotechniker-in-vollzeitlehrgangschwerpunkt-energie-und-gebaeudetechnikmeistervorbereitung-teile-i-und-ii/#termin-1"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13382,6 +13382,80 @@
     "chamber_slug": "hwk-dortmund",
     "chamber_name": "HWK Dortmund",
     "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "feinwerkmechaniker",
+    "trade_name": "Feinwerkmechaniker",
+    "title": "Feinwerkmechaniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 812,
+    "course_fee": 8630.0,
+    "course_fee_display": "8.630 €",
+    "exam_fee_scraped": 1804.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1804.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.804 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-feinwerkmechaniker/feinwerkmechaniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teile-i-und-ii/#termin-3"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "feinwerkmechaniker",
+    "trade_name": "Feinwerkmechaniker",
+    "title": "Feinwerkmechaniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 812,
+    "course_fee": 8630.0,
+    "course_fee_display": "8.630 €",
+    "exam_fee_scraped": 1804.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1804.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.804 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-feinwerkmechaniker/feinwerkmechaniker-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii/#termin-3"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "fliesen-platten-und-mosaikleger",
     "trade_name": "Fliesen-, Platten- und Mosaikleger",
     "title": "Fliesen-, Platten- und Mosaikleger (Teile I + II)",
@@ -13493,6 +13567,43 @@
     "chamber_slug": "hwk-dortmund",
     "chamber_name": "HWK Dortmund",
     "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "gerustbauer",
+    "trade_name": "Gerüstbauer",
+    "title": "Gerüstbauer (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 800,
+    "course_fee": 6950.0,
+    "course_fee_display": "6.950 €",
+    "exam_fee_scraped": 1644.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1644.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.644 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-geruestbauer/geruestbauer-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-2"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "installateur-und-heizungsbauer",
     "trade_name": "Installateur- und Heizungsbauer",
     "title": "Installateur- und Heizungsbauer (Teile I + II)",
@@ -13530,101 +13641,30 @@
     "chamber_slug": "hwk-dortmund",
     "chamber_name": "HWK Dortmund",
     "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil I)",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "trade_name": "Installateur- und Heizungsbauer",
+    "title": "Installateur- und Heizungsbauer (Teile I + II)",
     "parts": [
-      1
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-03-01",
-    "end_date": "2027-05-07",
-    "start_date_note": "",
-    "duration_hours": 336,
-    "course_fee": 3730.0,
-    "course_fee_display": "3.730 €",
-    "exam_fee_scraped": 854.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 854.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "854 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-2"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil I)",
-    "parts": [
-      1
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-03-01",
-    "end_date": "2027-05-07",
-    "start_date_note": "",
-    "duration_hours": 336,
-    "course_fee": 3730.0,
-    "course_fee_display": "3.730 €",
-    "exam_fee_scraped": 854.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 854.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "854 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-4"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil II)",
-    "parts": [
+      1,
       2
     ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "online",
-    "start_date": "2027-03-01",
-    "end_date": "2027-06-18",
+    "start_date": null,
+    "end_date": null,
     "start_date_note": "",
-    "duration_hours": 540,
-    "course_fee": 4220.0,
-    "course_fee_display": "4.220 €",
-    "exam_fee_scraped": 255.0,
+    "duration_hours": 1288,
+    "course_fee": 10716.0,
+    "course_fee_display": "10.716 €",
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 255.0,
+      "fee": 720.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "255 €",
-      "from_tariff": false
+      "display": "720 €",
+      "from_tariff": true
     },
     "city": "Dortmund",
     "street": "Schützenstraße 32-34",
@@ -13632,115 +13672,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-ii/#termin-1"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil I)",
-    "parts": [
-      1
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-06-28",
-    "end_date": "2027-09-03",
-    "start_date_note": "",
-    "duration_hours": 336,
-    "course_fee": 3730.0,
-    "course_fee_display": "3.730 €",
-    "exam_fee_scraped": 854.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 854.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "854 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-1"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil I)",
-    "parts": [
-      1
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-06-28",
-    "end_date": "2027-09-03",
-    "start_date_note": "",
-    "duration_hours": 336,
-    "course_fee": 3730.0,
-    "course_fee_display": "3.730 €",
-    "exam_fee_scraped": 854.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 854.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "854 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-3"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil II)",
-    "parts": [
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-10-25",
-    "end_date": "2028-02-18",
-    "start_date_note": "",
-    "duration_hours": 540,
-    "course_fee": 4220.0,
-    "course_fee_display": "4.220 €",
-    "exam_fee_scraped": 255.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 255.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "255 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-ii/#termin-2"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/installateur-und-heizungsbauer-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii/#termin-1"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -13776,42 +13708,6 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teil-i/#termin-1"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil I)",
-    "parts": [
-      1
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-11-15",
-    "end_date": "2028-11-10",
-    "start_date_note": "",
-    "duration_hours": 336,
-    "course_fee": 3730.0,
-    "course_fee_display": "3.730 €",
-    "exam_fee_scraped": 854.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 854.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "854 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "waitlist",
     "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teil-i/#termin-2"
   },
   {
@@ -13849,6 +13745,150 @@
     "longitude": 7.4529522,
     "availability": "available",
     "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-teilzeit-lehrgangmeistervorbereitung-teil-ii/#termin-1"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teil I)",
+    "parts": [
+      1
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 336,
+    "course_fee": 3730.0,
+    "course_fee_display": "3.730 €",
+    "exam_fee_scraped": 854.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 854.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "854 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teil-i/#termin-1"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teil II)",
+    "parts": [
+      2
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 540,
+    "course_fee": 4220.0,
+    "course_fee_display": "4.220 €",
+    "exam_fee_scraped": 255.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 255.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "255 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-teilzeit-lehrgangmeistervorbereitung-teil-ii/#termin-2"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teil I)",
+    "parts": [
+      1
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": null,
+    "course_fee": null,
+    "course_fee_display": "—",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 854.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "854 €",
+      "from_tariff": true
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-i-2/#termin-1"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teil II)",
+    "parts": [
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": null,
+    "course_fee": null,
+    "course_fee_display": "—",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 255.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "255 €",
+      "from_tariff": true
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-vollzeitlehrgang-meistervorbereitung-teil-ii/#termin-1"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14002,6 +14042,80 @@
     "chamber_slug": "hwk-dortmund",
     "chamber_name": "HWK Dortmund",
     "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "metallbauer",
+    "trade_name": "Metallbauer",
+    "title": "Metallbauer (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 812,
+    "course_fee": 8630.0,
+    "course_fee_display": "8.630 €",
+    "exam_fee_scraped": 1630.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1630.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.630 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-metallbauer/metallbauer-in-teilzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-3"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "metallbauer",
+    "trade_name": "Metallbauer",
+    "title": "Metallbauer (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 812,
+    "course_fee": 8630.0,
+    "course_fee_display": "8.630 €",
+    "exam_fee_scraped": 1630.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1630.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.630 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-metallbauer/metallbauer-in-vollzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-3"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "tischler",
     "trade_name": "Tischler",
     "title": "Tischler (Teile I + II)",
@@ -14039,43 +14153,6 @@
     "chamber_slug": "hwk-dortmund",
     "chamber_name": "HWK Dortmund",
     "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "tischler",
-    "trade_name": "Tischler",
-    "title": "Tischler (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "online",
-    "start_date": null,
-    "end_date": null,
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": null,
-    "course_fee_display": "—",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 720.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "720 €",
-      "from_tariff": true
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/tischler-in-teilzeitlehrgang-meistervorbereitung-teile-i-und-ii/#termin-2"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "allgemein-teil-iii-iv",
     "trade_name": "Wirtschaft, Recht, Pädagogik",
     "title": "Berufs- und Arbeitspädagogik (Teil IV)",
@@ -14106,7 +14183,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-1"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-2"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14179,7 +14256,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-7"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-8"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14251,7 +14328,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-7"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-8"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14287,7 +14364,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-8"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-9"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14323,7 +14400,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-8"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-9"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14359,7 +14436,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-2"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-3"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14431,7 +14508,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-3"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-4"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14503,7 +14580,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-4"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-5"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14539,7 +14616,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-9"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-10"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14575,7 +14652,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-9"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-10"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14647,7 +14724,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-5"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-6"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14719,7 +14796,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-6"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-7"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14791,7 +14868,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-7"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-8"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14863,7 +14940,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "waitlist",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-8"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-9"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -14935,7 +15012,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-9"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-10"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15007,7 +15084,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-10"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-11"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15043,7 +15120,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-11"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-12"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15079,7 +15156,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-10"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-11"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15115,7 +15192,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-11"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-12"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15151,7 +15228,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-10"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-11"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15223,7 +15300,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-11"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-12"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15295,7 +15372,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-12"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-13"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15367,7 +15444,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-12"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-13"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15403,7 +15480,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-12"
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-13"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15439,7 +15516,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-13"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-14"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15511,7 +15588,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-14"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-15"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15691,7 +15768,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-15"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-16"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -15727,7 +15804,7 @@
     "latitude": 51.5206367,
     "longitude": 7.4529522,
     "availability": "available",
-    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-16"
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-17"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -16027,6 +16104,78 @@
     "parts": [
       4
     ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 108,
+    "course_fee": 750.0,
+    "course_fee_display": "750 €",
+    "exam_fee_scraped": 239.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 239.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "239 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-7"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "trade_name": "Wirtschaft, Recht, Pädagogik",
+    "title": "Berufs- und Arbeitspädagogik (Teil IV)",
+    "parts": [
+      4
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 108,
+    "course_fee": 750.0,
+    "course_fee_display": "750 €",
+    "exam_fee_scraped": 239.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 239.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "239 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-vollzeit/#termin-1"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "trade_name": "Wirtschaft, Recht, Pädagogik",
+    "title": "Berufs- und Arbeitspädagogik (Teil IV)",
+    "parts": [
+      4
+    ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "online",
@@ -16052,6 +16201,78 @@
     "longitude": 7.4529522,
     "availability": "unknown",
     "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-geruestbauer/ausbildung-der-ausbilder-nach-der-aevo-der-sozialkasse/#termin-1"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "trade_name": "Wirtschaft, Recht, Pädagogik",
+    "title": "Wirtschaft und Recht (Teil III)",
+    "parts": [
+      3
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 300,
+    "course_fee": 2015.0,
+    "course_fee_display": "2.015 €",
+    "exam_fee_scraped": 260.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 260.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "260 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufm-betriebsfuehrung-hwo-teilzeit/#termin-7"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "trade_name": "Wirtschaft, Recht, Pädagogik",
+    "title": "Wirtschaft und Recht (Teil III)",
+    "parts": [
+      3
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 300,
+    "course_fee": 2015.0,
+    "course_fee_display": "2.015 €",
+    "exam_fee_scraped": 260.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 260.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "260 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/gepr-fachmann-frau-fuer-kaufmaennische-betriebsfuehrung-hwo-vollzeit/#termin-14"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -16089,6 +16310,43 @@
     "longitude": 7.4529522,
     "availability": "available",
     "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/zahntechniker-in-teilzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-1"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "zahntechniker",
+    "trade_name": "Zahntechniker",
+    "title": "Zahntechniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 1240,
+    "course_fee": 11940.0,
+    "course_fee_display": "11.940 €",
+    "exam_fee_scraped": 1521.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1521.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.521 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/zahntechniker-in-teilzeitlehrgang-meistervorbereitung-teile-i-und-ii-2/#termin-2"
   },
   {
     "chamber_slug": "hwk-dortmund",
@@ -16307,6 +16565,78 @@
     "longitude": 7.4529522,
     "availability": "available",
     "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-zweiradmechaniker/zweiradmechaniker-in-vollzeitlehrgang-schwerpunkt-motorradtechnik-meistervorbereitung-teil-ii/#termin-2"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "zweiradmechaniker",
+    "trade_name": "Zweiradmechaniker",
+    "title": "Zweiradmechaniker (Teil I)",
+    "parts": [
+      1
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 270,
+    "course_fee": 3280.0,
+    "course_fee_display": "3.280 €",
+    "exam_fee_scraped": 1011.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1011.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.011 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-zweiradmechaniker/zweiradmechaniker-in-vollzeitlehrgang-schwerpunkt-motorradtechnik-meistervorbereitung-teil-i/#termin-3"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "zweiradmechaniker",
+    "trade_name": "Zweiradmechaniker",
+    "title": "Zweiradmechaniker (Teil II)",
+    "parts": [
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "online",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 495,
+    "course_fee": 5620.0,
+    "course_fee_display": "5.620 €",
+    "exam_fee_scraped": 255.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 255.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "255 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-zweiradmechaniker/zweiradmechaniker-in-vollzeitlehrgang-schwerpunkt-motorradtechnik-meistervorbereitung-teil-ii/#termin-3"
   },
   {
     "chamber_slug": "hwk-dresden",
@@ -20518,7 +20848,7 @@
     "zip_code": "40221",
     "latitude": 51.2052396,
     "longitude": 6.7578972,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-duesseldorf.de/31,0,coursedetail.html?id=61045"
   },
   {
@@ -31803,7 +32133,7 @@
     "zip_code": "21079",
     "latitude": 53.4582352,
     "longitude": 9.9959008,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.elbcampus.de/weiterbildung/ada-ausbildung-der-ausbilder/"
   },
   {
@@ -40085,9 +40415,9 @@
     "start_date": "2027-02-15",
     "end_date": "2027-11-26",
     "start_date_note": "",
-    "duration_hours": 420,
-    "course_fee": 6100.0,
-    "course_fee_display": "6.100 €",
+    "duration_hours": 335,
+    "course_fee": 5100.0,
+    "course_fee_display": "5.100 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -43586,6 +43916,43 @@
     "chamber_slug": "hwk-koeln",
     "chamber_name": "HWK zu Köln",
     "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "backer",
+    "trade_name": "Bäcker",
+    "title": "Bäcker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": "2028-03-06",
+    "end_date": "2028-05-24",
+    "start_date_note": "",
+    "duration_hours": 460,
+    "course_fee": 6722.0,
+    "course_fee_display": "6.722 €",
+    "exam_fee_scraped": 1310.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1310.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.310 €",
+      "from_tariff": false
+    },
+    "city": "Online",
+    "street": "",
+    "zip_code": "",
+    "latitude": null,
+    "longitude": null,
+    "availability": "available",
+    "source_url": "https://www.hwk-koeln.de/32,0,coursedetail.html?id=40188"
+  },
+  {
+    "chamber_slug": "hwk-koeln",
+    "chamber_name": "HWK zu Köln",
+    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "dachdecker",
     "trade_name": "Dachdecker",
     "title": "Dachdecker (Teile I + II)",
@@ -45375,7 +45742,7 @@
     "zip_code": "53175",
     "latitude": 50.706328,
     "longitude": 7.1432405,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-koeln.de/32,0,coursedetail.html?id=36448"
   },
   {
@@ -45843,7 +46210,7 @@
     "zip_code": "50827",
     "latitude": 50.9758161,
     "longitude": 6.8975287,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-koeln.de/32,0,coursedetail.html?id=34325"
   },
   {
@@ -45987,7 +46354,7 @@
     "zip_code": "50827",
     "latitude": 50.9758161,
     "longitude": 6.8975287,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-koeln.de/32,0,coursedetail.html?id=34301"
   },
   {
@@ -51749,6 +52116,43 @@
     "chamber_slug": "hwk-leipzig",
     "chamber_name": "HWK zu Leipzig",
     "chamber_region": "Sachsen",
+    "trade_slug": "elektrotechniker",
+    "trade_name": "Elektrotechniker",
+    "title": "Elektrotechniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": "2030-01-28",
+    "end_date": "2030-11-08",
+    "start_date_note": "",
+    "duration_hours": 1060,
+    "course_fee": 16089.0,
+    "course_fee_display": "16.089 €",
+    "exam_fee_scraped": 715.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 715.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "715 €",
+      "from_tariff": false
+    },
+    "city": "Borsdorf",
+    "street": "Steinweg 3",
+    "zip_code": "04451",
+    "latitude": 51.348242,
+    "longitude": 12.5485819,
+    "availability": "available",
+    "source_url": "https://www.hwk-leipzig.de/3,0,coursedetail.html?id=78137"
+  },
+  {
+    "chamber_slug": "hwk-leipzig",
+    "chamber_name": "HWK zu Leipzig",
+    "chamber_region": "Sachsen",
     "trade_slug": "fleischer",
     "trade_name": "Fleischer",
     "title": "Fleischer (Teile I + II)",
@@ -53654,43 +54058,6 @@
     "chamber_region": "Schleswig-Holstein",
     "trade_slug": "allgemein-teil-iii-iv",
     "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht, Pädagogik (Teile III + IV)",
-    "parts": [
-      3,
-      4
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "online",
-    "start_date": "2027-02-09",
-    "end_date": "2027-12-21",
-    "start_date_note": "",
-    "duration_hours": 350,
-    "course_fee": 2750.0,
-    "course_fee_display": "2.750 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 760.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "760 €",
-      "from_tariff": true
-    },
-    "city": "Online",
-    "street": "",
-    "zip_code": "",
-    "latitude": null,
-    "longitude": null,
-    "availability": "available",
-    "source_url": "https://www.hwk-luebeck.de/weiterbildung/fort-und-weiterbildungskurse#/vorlage/MVK/63669?kurs=12966"
-  },
-  {
-    "chamber_slug": "hwk-luebeck",
-    "chamber_name": "HWK Lübeck",
-    "chamber_region": "Schleswig-Holstein",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
     "title": "Berufs- und Arbeitspädagogik (Teil IV)",
     "parts": [
       4
@@ -54527,7 +54894,7 @@
     "zip_code": "",
     "latitude": 52.1314783,
     "longitude": 11.6400789,
-    "availability": "full",
+    "availability": "available",
     "source_url": "https://www.hwk-magdeburg.de/16,0,coursedetail.html?id=49774"
   },
   {
@@ -60882,13 +61249,13 @@
     "duration_hours": 1450,
     "course_fee": 10690.0,
     "course_fee_display": "10.690 €",
-    "exam_fee_scraped": 640.0,
+    "exam_fee_scraped": 540.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 640.0,
+      "fee": 540.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "640 €",
+      "display": "540 €",
       "from_tariff": false
     },
     "city": "Traunstein",
@@ -63248,8 +63615,8 @@
     "end_date": "2028-01-21",
     "start_date_note": "",
     "duration_hours": null,
-    "course_fee": 9800.0,
-    "course_fee_display": "9.800 €",
+    "course_fee": 10500.0,
+    "course_fee_display": "10.500 €",
     "exam_fee_scraped": 1400.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -63285,8 +63652,8 @@
     "end_date": "2028-11-10",
     "start_date_note": "",
     "duration_hours": null,
-    "course_fee": 9800.0,
-    "course_fee_display": "9.800 €",
+    "course_fee": 10500.0,
+    "course_fee_display": "10.500 €",
     "exam_fee_scraped": 1400.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -63359,8 +63726,8 @@
     "end_date": "2029-09-14",
     "start_date_note": "",
     "duration_hours": null,
-    "course_fee": 9800.0,
-    "course_fee_display": "9.800 €",
+    "course_fee": 10500.0,
+    "course_fee_display": "10.500 €",
     "exam_fee_scraped": 1400.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -63375,7 +63742,7 @@
     "zip_code": "48147",
     "latitude": 51.9830337,
     "longitude": 7.6358696,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hbz-bildung.de/de/weiterbildung/tischler-meisterschule-teile-i-und-ii-vollzeit-97693#termin-3"
   },
   {
@@ -63396,8 +63763,8 @@
     "end_date": "2030-07-19",
     "start_date_note": "",
     "duration_hours": null,
-    "course_fee": 9800.0,
-    "course_fee_display": "9.800 €",
+    "course_fee": 10500.0,
+    "course_fee_display": "10.500 €",
     "exam_fee_scraped": 1400.0,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -63708,7 +64075,7 @@
     "zip_code": "48147",
     "latitude": 51.9830337,
     "longitude": 7.6358696,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hbz-bildung.de/de/weiterbildung/ada-und-gepr-fachmann-und-fachfrau-meisterschule-teile-iv-iii-vollzeit-92355#termin-6"
   },
   {
@@ -67005,20 +67372,19 @@
     "chamber_region": "Bayern",
     "trade_slug": "kfz-techniker",
     "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teile I + II)",
+    "title": "Kfz.-Techniker (Teil II)",
     "parts": [
-      1,
       2
     ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
     "start_date": "2027-04-12",
-    "end_date": "2027-10-28",
+    "end_date": "2027-07-22",
     "start_date_note": "",
-    "duration_hours": 850,
-    "course_fee": 7730.0,
-    "course_fee_display": "7.730 €",
+    "duration_hours": 550,
+    "course_fee": 4090.0,
+    "course_fee_display": "4.090 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -67035,6 +67401,42 @@
     "longitude": 12.1999128,
     "availability": "full",
     "source_url": "https://www.hwkno.de/76,0,coursedetail.html?id=1017921"
+  },
+  {
+    "chamber_slug": "hwk-niederbayern-oberpfalz",
+    "chamber_name": "HWK Niederbayern-Oberpfalz",
+    "chamber_region": "Bayern",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teil I)",
+    "parts": [
+      1
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": "2027-08-31",
+    "end_date": "2027-10-28",
+    "start_date_note": "",
+    "duration_hours": 300,
+    "course_fee": 3640.0,
+    "course_fee_display": "3.640 €",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": null,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "",
+      "from_tariff": false
+    },
+    "city": "Landshut",
+    "street": "Am Lurzenhof 10 b",
+    "zip_code": "84036",
+    "latitude": 48.5594648,
+    "longitude": 12.1999128,
+    "availability": "full",
+    "source_url": "https://www.hwkno.de/76,0,coursedetail.html?id=1027587"
   },
   {
     "chamber_slug": "hwk-niederbayern-oberpfalz",
@@ -84693,42 +85095,6 @@
     "parts": [
       4
     ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-02-08",
-    "end_date": "2027-02-27",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": null,
-    "course_fee_display": "—",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 221.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "221 €",
-      "from_tariff": true
-    },
-    "city": "Osnabrück",
-    "street": "Bramscher Straße 134 - 136",
-    "zip_code": "49088",
-    "latitude": 52.290842,
-    "longitude": 8.0401607,
-    "availability": "available",
-    "source_url": "https://www.btz-osnabrueck.de/seminar/mstrbtzc/#kurs-20271"
-  },
-  {
-    "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
-    "chamber_name": "HWK Osnabrück-Emsland-Grafschaft Bentheim",
-    "chamber_region": "Niedersachsen",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Berufs- und Arbeitspädagogik (Teil IV)",
-    "parts": [
-      4
-    ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
@@ -91509,7 +91875,7 @@
     "latitude": null,
     "longitude": null,
     "availability": "available",
-    "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=135927"
+    "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=136183"
   },
   {
     "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
@@ -91524,8 +91890,8 @@
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
-    "start_date": "2026-12-16",
-    "end_date": "2027-01-14",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-19",
     "start_date_note": "",
     "duration_hours": null,
     "course_fee": null,
@@ -91545,7 +91911,7 @@
     "latitude": null,
     "longitude": null,
     "availability": "available",
-    "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=136183"
+    "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=135927"
   },
   {
     "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
@@ -99287,45 +99653,6 @@
     "chamber_region": "Saarland",
     "trade_slug": "elektrotechniker",
     "trade_name": "Elektrotechniker",
-    "title": "Elektrotechniker (Teile I + II + III + IV)",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-08-09",
-    "end_date": "2028-06-30",
-    "start_date_note": "",
-    "duration_hours": 1400,
-    "course_fee": 6040.0,
-    "course_fee_display": "6.040 €",
-    "exam_fee_scraped": 1790.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1790.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.790 €",
-      "from_tariff": false
-    },
-    "city": "Saarbrücken",
-    "street": "Hohenzollernstraße 47-49",
-    "zip_code": "66117",
-    "latitude": 49.2297,
-    "longitude": 6.9967,
-    "availability": "full",
-    "source_url": "https://www.hwk-saarland.de/seminar/ms-elektrotechnik-vollzeit-msvzet/"
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "chamber_name": "HWK des Saarlandes",
-    "chamber_region": "Saarland",
-    "trade_slug": "elektrotechniker",
-    "trade_name": "Elektrotechniker",
     "title": "Elektrotechniker (Teil II)",
     "parts": [
       2
@@ -99470,45 +99797,6 @@
     "chamber_region": "Saarland",
     "trade_slug": "feinwerkmechaniker",
     "trade_name": "Feinwerkmechaniker",
-    "title": "Feinwerkmechaniker (Teile I + II + III + IV)",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-08-09",
-    "end_date": "2028-06-30",
-    "start_date_note": "",
-    "duration_hours": 1400,
-    "course_fee": 6070.0,
-    "course_fee_display": "6.070 €",
-    "exam_fee_scraped": 1790.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1790.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.790 €",
-      "from_tariff": false
-    },
-    "city": "Saarbrücken",
-    "street": "Hohenzollernstraße 47-49",
-    "zip_code": "66117",
-    "latitude": 49.2297,
-    "longitude": 6.9967,
-    "availability": "available",
-    "source_url": "https://www.hwk-saarland.de/seminar/ms-feinwerkmechaniker-vz-msvzfm/"
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "chamber_name": "HWK des Saarlandes",
-    "chamber_region": "Saarland",
-    "trade_slug": "feinwerkmechaniker",
-    "trade_name": "Feinwerkmechaniker",
     "title": "Feinwerkmechaniker (Teil II)",
     "parts": [
       2
@@ -99646,6 +99934,45 @@
     "longitude": 6.9967,
     "availability": "available",
     "source_url": "https://www.hwk-saarland.de/seminar/mv-teil-ii-feinwerkmechaniker-m2fm1/"
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "chamber_name": "HWK des Saarlandes",
+    "chamber_region": "Saarland",
+    "trade_slug": "feinwerkmechaniker",
+    "trade_name": "Feinwerkmechaniker",
+    "title": "Feinwerkmechaniker (Teile I + II + III + IV)",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 1400,
+    "course_fee": 6070.0,
+    "course_fee_display": "6.070 €",
+    "exam_fee_scraped": 1790.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1790.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.790 €",
+      "from_tariff": false
+    },
+    "city": "Saarbrücken",
+    "street": "Hohenzollernstraße 47-49",
+    "zip_code": "66117",
+    "latitude": 49.2297,
+    "longitude": 6.9967,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-saarland.de/seminar/ms-feinwerkmechaniker-vz-msvzfm/"
   },
   {
     "chamber_slug": "hwk-saarland",
@@ -99831,45 +100158,6 @@
     "longitude": 6.9967,
     "availability": "unknown",
     "source_url": "https://www.hwk-saarland.de/seminar/ms-friseure-vollzeit-msvzfri/"
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "chamber_name": "HWK des Saarlandes",
-    "chamber_region": "Saarland",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "trade_name": "Installateur und Heizungsbauer",
-    "title": "Installateur und Heizungsbauer (Teile I + II + III + IV)",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-08-09",
-    "end_date": "2028-06-30",
-    "start_date_note": "",
-    "duration_hours": 1400,
-    "course_fee": 4620.0,
-    "course_fee_display": "4.620 €",
-    "exam_fee_scraped": 1790.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1790.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.790 €",
-      "from_tariff": false
-    },
-    "city": "Saarbrücken",
-    "street": "Hohenzollernstraße 47-49",
-    "zip_code": "66117",
-    "latitude": 49.2297,
-    "longitude": 6.9967,
-    "availability": "available",
-    "source_url": "https://www.hwk-saarland.de/seminar/ms-installateur-und-heizungsbauer-vz-msvzshk/"
   },
   {
     "chamber_slug": "hwk-saarland",
@@ -100127,6 +100415,45 @@
     "chamber_slug": "hwk-saarland",
     "chamber_name": "HWK des Saarlandes",
     "chamber_region": "Saarland",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "trade_name": "Installateur und Heizungsbauer",
+    "title": "Installateur und Heizungsbauer (Teile I + II + III + IV)",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 1400,
+    "course_fee": 4620.0,
+    "course_fee_display": "4.620 €",
+    "exam_fee_scraped": 1790.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1790.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.790 €",
+      "from_tariff": false
+    },
+    "city": "Saarbrücken",
+    "street": "Hohenzollernstraße 47-49",
+    "zip_code": "66117",
+    "latitude": 49.2297,
+    "longitude": 6.9967,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-saarland.de/seminar/ms-installateur-und-heizungsbauer-vz-msvzshk/"
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "chamber_name": "HWK des Saarlandes",
+    "chamber_region": "Saarland",
     "trade_slug": "kfz-techniker",
     "trade_name": "Kfz.-Techniker",
     "title": "Kfz.-Techniker (Teile I + II + III + IV)",
@@ -100159,7 +100486,7 @@
     "zip_code": "66117",
     "latitude": 49.2297,
     "longitude": 6.9967,
-    "availability": "full",
+    "availability": "available",
     "source_url": "https://www.hwk-saarland.de/seminar/ms-kraftfahrzeugtechnik-vollzeit-msvzkfz/"
   },
   {
@@ -100567,45 +100894,6 @@
     "chamber_region": "Saarland",
     "trade_slug": "metallbauer",
     "trade_name": "Metallbauer",
-    "title": "Metallbauer (Teile I + II + III + IV)",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-08-09",
-    "end_date": "2028-06-30",
-    "start_date_note": "",
-    "duration_hours": 1400,
-    "course_fee": 6070.0,
-    "course_fee_display": "6.070 €",
-    "exam_fee_scraped": 1790.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1790.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.790 €",
-      "from_tariff": false
-    },
-    "city": "Saarbrücken",
-    "street": "Hohenzollernstraße 47-49",
-    "zip_code": "66117",
-    "latitude": 49.2297,
-    "longitude": 6.9967,
-    "availability": "available",
-    "source_url": "https://www.hwk-saarland.de/seminar/ms-metallbauer-vz-msvzmb/"
-  },
-  {
-    "chamber_slug": "hwk-saarland",
-    "chamber_name": "HWK des Saarlandes",
-    "chamber_region": "Saarland",
-    "trade_slug": "metallbauer",
-    "trade_name": "Metallbauer",
     "title": "Metallbauer (Teil II)",
     "parts": [
       2
@@ -100707,6 +100995,45 @@
     "longitude": 6.9967,
     "availability": "available",
     "source_url": "https://www.hwk-saarland.de/seminar/mv-teil-i-metallbauer-m1mb/"
+  },
+  {
+    "chamber_slug": "hwk-saarland",
+    "chamber_name": "HWK des Saarlandes",
+    "chamber_region": "Saarland",
+    "trade_slug": "metallbauer",
+    "trade_name": "Metallbauer",
+    "title": "Metallbauer (Teile I + II + III + IV)",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 1400,
+    "course_fee": 6070.0,
+    "course_fee_display": "6.070 €",
+    "exam_fee_scraped": 1790.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1790.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.790 €",
+      "from_tariff": false
+    },
+    "city": "Saarbrücken",
+    "street": "Hohenzollernstraße 47-49",
+    "zip_code": "66117",
+    "latitude": 49.2297,
+    "longitude": 6.9967,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-saarland.de/seminar/ms-metallbauer-vz-msvzmb/"
   },
   {
     "chamber_slug": "hwk-saarland",
@@ -101941,7 +102268,7 @@
     "zip_code": "87435",
     "latitude": 47.7174731,
     "longitude": 10.3185888,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.bildungschwaben.de/3711,0,coursedetail.html?id=394322"
   },
   {
@@ -107694,6 +108021,43 @@
     "chamber_slug": "hwk-suedthueringen-suhl",
     "chamber_name": "HWK Südthüringen",
     "chamber_region": "Thüringen",
+    "trade_slug": "friseur",
+    "trade_name": "Friseur",
+    "title": "Friseur (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "presence",
+    "start_date": null,
+    "end_date": null,
+    "start_date_note": "",
+    "duration_hours": 424,
+    "course_fee": 6390.0,
+    "course_fee_display": "6.390 €",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 555.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "555 €",
+      "from_tariff": true
+    },
+    "city": "Rohr",
+    "street": "Kloster 1",
+    "zip_code": "98530",
+    "latitude": 50.707055,
+    "longitude": 10.891878,
+    "availability": "unknown",
+    "source_url": "https://www.hwk-suedthueringen.de/seminar/mo_friko_mo/"
+  },
+  {
+    "chamber_slug": "hwk-suedthueringen-suhl",
+    "chamber_name": "HWK Südthüringen",
+    "chamber_region": "Thüringen",
     "trade_slug": "glasapparatebauer",
     "trade_name": "Glasapparatebauer",
     "title": "Glasapparatebauer (Teil I)",
@@ -112303,7 +112667,7 @@
     "zip_code": "54292",
     "latitude": 49.775426,
     "longitude": 6.6804464,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.hwk-trier.de/kurse/teil-iii-metallbauer-54,0,coursedetail.html?id=60516&search-onr=54&img=1"
   },
   {
@@ -116723,7 +117087,7 @@
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
     "start_date": "2027-01-11",
-    "end_date": "2027-03-27",
+    "end_date": "2027-03-25",
     "start_date_note": "",
     "duration_hours": 466,
     "course_fee": 4150.0,
@@ -116961,7 +117325,7 @@
     "zip_code": "35576",
     "latitude": 50.5548159,
     "longitude": 8.4921662,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.hwk-wiesbaden.de/kurse/meistervorbereitung-im-friseurhandwerk-teile-i-ii-vollzeit-44,0,coursedetail.html?id=121726&search-onr=44&img=2"
   },
   {

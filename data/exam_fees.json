@@ -610,6 +610,13 @@
           "qualifier": ""
         }
       },
+      "elektrotechniker": {
+        "1,2": {
+          "fee": 1398.0,
+          "fee_max": null,
+          "qualifier": ""
+        }
+      },
       "feinwerkmechaniker": {
         "1,2": {
           "fee": 1804.0,
@@ -1736,6 +1743,13 @@
           "qualifier": ""
         }
       },
+      "backer": {
+        "1,2": {
+          "fee": 1310.0,
+          "fee_max": null,
+          "qualifier": ""
+        }
+      },
       "dachdecker": {
         "1,2": {
           "fee": 1400.0,
@@ -2363,7 +2377,7 @@
       },
       "zimmerer": {
         "1,2": {
-          "fee": 640.0,
+          "fee": 540.0,
           "fee_max": null,
           "qualifier": ""
         }
