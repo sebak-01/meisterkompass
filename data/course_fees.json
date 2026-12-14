@@ -171,6 +171,16 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2750.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
     "chamber_slug": "hwk-potsdam",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -262,6 +272,16 @@
       3
     ],
     "fee": 2580.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
+    "chamber_slug": "hwk-ostmecklenburg-vorpommern",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 1724.0,
     "exam_fee_scraped": null,
     "is_generic": true
   },
@@ -710,37 +730,6 @@
     "chamber_slug": "hwk-duesseldorf",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
-      3
-    ],
-    "fee": 1955.0,
-    "exam_fee_scraped": 240.0,
-    "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-mannheim",
-    "trade_slug": "maler-und-lackierer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10500.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2750.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-duesseldorf",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
       4
     ],
     "fee": 705.0,
@@ -786,6 +775,16 @@
     ],
     "fee": 785.0,
     "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
+    "chamber_slug": "hwk-duesseldorf",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 1955.0,
+    "exam_fee_scraped": 240.0,
     "is_generic": true
   },
   {
@@ -865,13 +864,14 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-kassel",
+    "chamber_slug": "hwk-pfalz",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
-      3
+      3,
+      4
     ],
-    "fee": 2500.0,
-    "exam_fee_scraped": null,
+    "fee": 2300.0,
+    "exam_fee_scraped": 600.0,
     "is_generic": true
   },
   {
@@ -1039,6 +1039,16 @@
     "fee": 4200.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 1485.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -1238,16 +1248,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-braunschweig-lueneburg-stade",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2400.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-magdeburg",
     "trade_slug": "friseur",
     "parts": [
@@ -1368,16 +1368,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-ostmecklenburg-vorpommern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 1724.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-rheinhessen",
     "trade_slug": "horakustiker",
     "parts": [
@@ -1398,16 +1388,6 @@
     "fee": 3950.0,
     "exam_fee_scraped": null,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-hamburg",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      4
-    ],
-    "fee": 875.0,
-    "exam_fee_scraped": 225.0,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-freiburg",
@@ -1629,6 +1609,16 @@
     "fee": 5320.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-hamburg",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      4
+    ],
+    "fee": 875.0,
+    "exam_fee_scraped": 225.0,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-bremen",
@@ -2301,6 +2291,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
+    "trade_slug": "kfz-techniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9140.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-stuttgart",
     "trade_slug": "karosserie-und-fahrzeugbauer",
     "parts": [
@@ -2310,6 +2311,16 @@
     "fee": 6390.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-braunschweig-lueneburg-stade",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2400.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-konstanz",
@@ -2530,6 +2541,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-bremen",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8900.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-chemnitz",
     "trade_slug": "drechsler",
     "parts": [
@@ -2561,17 +2583,6 @@
     "fee": 12395.0,
     "exam_fee_scraped": 2300.0,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-pfalz",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3,
-      4
-    ],
-    "fee": 2300.0,
-    "exam_fee_scraped": 600.0,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-potsdam",
@@ -4079,17 +4090,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9140.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-reutlingen",
     "trade_slug": "massschneider",
     "parts": [
@@ -4911,17 +4911,6 @@
       2
     ],
     "fee": 11275.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-bremen",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9500.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -5957,6 +5946,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-duesseldorf",
+    "trade_slug": "orthopadieschuhmacher",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8998.0,
+    "exam_fee_scraped": 1540.0,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-saarland",
     "trade_slug": "fliesen-platten-und-mosaikleger",
     "parts": [
@@ -6093,17 +6093,6 @@
     ],
     "fee": 7591.0,
     "exam_fee_scraped": 950.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-pfalz",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7350.0,
-    "exam_fee_scraped": 1000.0,
     "is_generic": false
   },
   {
@@ -6314,17 +6303,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-schwaben",
-    "trade_slug": "elektrotechniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 8300.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-koblenz",
     "trade_slug": "elektrotechniker",
     "parts": [
@@ -6387,6 +6365,17 @@
     ],
     "fee": 8800.0,
     "exam_fee_scraped": 500.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-schwaben",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8300.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -6811,6 +6800,17 @@
       4
     ],
     "fee": 4950.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-mannheim",
+    "trade_slug": "maler-und-lackierer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 10500.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7720,6 +7720,17 @@
     ],
     "fee": 10660.0,
     "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-pfalz",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 7200.0,
+    "exam_fee_scraped": 1000.0,
     "is_generic": false
   },
   {
