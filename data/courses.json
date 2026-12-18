@@ -1705,43 +1705,6 @@
     "chamber_slug": "hwk-berlin",
     "chamber_name": "HWK Berlin",
     "chamber_region": "Berlin",
-    "trade_slug": "elektrotechniker",
-    "trade_name": "Elektrotechniker",
-    "title": "Elektrotechniker (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-01-31",
-    "end_date": "2028-11-03",
-    "start_date_note": "",
-    "duration_hours": 1400,
-    "course_fee": 13500.0,
-    "course_fee_display": "13.500 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 587.5,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "588 €",
-      "from_tariff": true
-    },
-    "city": "Berlin",
-    "street": "Mehringdamm 14",
-    "zip_code": "10961",
-    "latitude": 52.4966028,
-    "longitude": 13.388784,
-    "availability": "waitlist",
-    "source_url": "https://www.bildung4u.de/kurse/meistervorbereitungslehrgang-elektrotechnik-teil-i-und-teil-ii-3911,0,coursedetail.html?id=62683&search-onr=3911&img=14"
-  },
-  {
-    "chamber_slug": "hwk-berlin",
-    "chamber_name": "HWK Berlin",
-    "chamber_region": "Berlin",
     "trade_slug": "installateur-und-heizungsbauer",
     "trade_name": "Installateur- und Heizungsbauer",
     "title": "Installateur- und Heizungsbauer (Teile I + II)",
@@ -1995,7 +1958,7 @@
     "latitude": 52.4966028,
     "longitude": 13.388784,
     "availability": "available",
-    "source_url": "https://www.bildung4u.de/kurse/meistervorbereitungslehrgang-tischler-teil-i-und-teil-ii-3911,0,coursedetail.html?id=61925&search-onr=3911&img=15"
+    "source_url": "https://www.bildung4u.de/kurse/meistervorbereitungslehrgang-tischler-teil-i-und-teil-ii-3911,0,coursedetail.html?id=61925&search-onr=3911&img=14"
   },
   {
     "chamber_slug": "hwk-berlin",
@@ -2032,7 +1995,7 @@
     "latitude": 52.4966028,
     "longitude": 13.388784,
     "availability": "available",
-    "source_url": "https://www.bildung4u.de/kurse/meistervorbereitungslehrgang-tischler-teil-i-und-teil-ii-3911,0,coursedetail.html?id=62089&search-onr=3911&img=16"
+    "source_url": "https://www.bildung4u.de/kurse/meistervorbereitungslehrgang-tischler-teil-i-und-teil-ii-3911,0,coursedetail.html?id=62089&search-onr=3911&img=15"
   },
   {
     "chamber_slug": "hwk-berlin",
@@ -2193,7 +2156,7 @@
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
     "start_date": "2027-02-12",
-    "end_date": "2027-08-27",
+    "end_date": "2027-08-28",
     "start_date_note": "",
     "duration_hours": 288,
     "course_fee": 2100.0,
@@ -13169,6 +13132,43 @@
       1,
       2
     ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "online",
+    "start_date": "2027-10-11",
+    "end_date": "2029-11-21",
+    "start_date_note": "",
+    "duration_hours": 1224,
+    "course_fee": 10185.0,
+    "course_fee_display": "10.185 €",
+    "exam_fee_scraped": 1398.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1398.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.398 €",
+      "from_tariff": false
+    },
+    "city": "Dortmund",
+    "street": "Schützenstraße 32-34",
+    "zip_code": "44147",
+    "latitude": 51.5206367,
+    "longitude": 7.4529522,
+    "availability": "waitlist",
+    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/elektrotechniker-in-teilzeitlehrgang-schwerpunkt-energie-und-gebaeudetechnik-meistervorbereitung-teile-i-und-ii/#termin-2"
+  },
+  {
+    "chamber_slug": "hwk-dortmund",
+    "chamber_name": "HWK Dortmund",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "elektrotechniker",
+    "trade_name": "Elektrotechniker",
+    "title": "Elektrotechniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "online",
@@ -13212,7 +13212,7 @@
     "start_date": null,
     "end_date": null,
     "start_date_note": "",
-    "duration_hours": null,
+    "duration_hours": 1224,
     "course_fee": 10185.0,
     "course_fee_display": "10.185 €",
     "exam_fee_scraped": 1398.0,
@@ -14070,7 +14070,7 @@
     "zip_code": "44147",
     "latitude": 51.5206367,
     "longitude": 7.4529522,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.hwk-do.de/event/seminar/meisterkurse-ausbildung-der-ausbilder/ausbildung-der-ausbilder-nach-der-aevo-teilzeit/#termin-7"
   },
   {
@@ -25502,7 +25502,7 @@
     "zip_code": "",
     "latitude": 50.9777974,
     "longitude": 11.0287364,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-erfurt.de/4,0,coursedetail.html?id=65842"
   },
   {
@@ -26126,7 +26126,7 @@
     "zip_code": "",
     "latitude": 54.5797194,
     "longitude": 9.5331938,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-flensburg.de/weiterbildung/kurse-seminare#/vorlage/MVK/475?kurs=25184"
   },
   {
@@ -32522,7 +32522,7 @@
     "zip_code": "21079",
     "latitude": 53.4582352,
     "longitude": 9.9959008,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.elbcampus.de/weiterbildung/gepr.-fachmann-frau-fuer-kaufmaennische-betriebsfuehrung-hwo/"
   },
   {
@@ -44596,7 +44596,7 @@
     "zip_code": "50827",
     "latitude": 50.9758161,
     "longitude": 6.8975287,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.hwk-koeln.de/32,0,coursedetail.html?id=36024"
   },
   {
@@ -50962,43 +50962,6 @@
       1,
       2
     ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-11-16",
-    "end_date": "2028-06-17",
-    "start_date_note": "",
-    "duration_hours": 908,
-    "course_fee": 7390.0,
-    "course_fee_display": "7.390 €",
-    "exam_fee_scraped": 2430.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 2430.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "2.430 €",
-      "from_tariff": false
-    },
-    "city": "Waldshut-Tiengen",
-    "street": "Friedrichstraße 3",
-    "zip_code": "79761",
-    "latitude": 47.6246072,
-    "longitude": 8.2170138,
-    "availability": "available",
-    "source_url": "https://www.bildungsakademie.de/seminar/mv_maler/#uni-kurs-1005611"
-  },
-  {
-    "chamber_slug": "hwk-konstanz",
-    "chamber_name": "HWK Konstanz",
-    "chamber_region": "Baden-Württemberg",
-    "trade_slug": "maler-und-lackierer",
-    "trade_name": "Maler und Lackierer",
-    "title": "Maler und Lackierer (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "hybrid",
@@ -56092,7 +56055,7 @@
     "zip_code": "68167",
     "latitude": 49.4936232,
     "longitude": 8.5038439,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.hwk-mannheim.de/kurse/meistervorbereitung-maler-und-lackierer-teil-i-ii-maler-65,0,coursedetail.html?id=85004&search-onr=65&img=2"
   },
   {
@@ -57052,6 +57015,43 @@
     "longitude": 11.1248482,
     "availability": "available",
     "source_url": "https://www.hwk-akademie.de/3751,0,coursedetail.html?id=625721"
+  },
+  {
+    "chamber_slug": "hwk-mittelfranken",
+    "chamber_name": "HWK für Mittelfranken",
+    "chamber_region": "Bayern",
+    "trade_slug": "stuckateur",
+    "trade_name": "Stuckateur",
+    "title": "Stuckateur (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
+    "format": "full_time",
+    "format_display": "Vollzeit",
+    "teaching_mode": "presence",
+    "start_date": "2028-09-12",
+    "end_date": "2029-03-16",
+    "start_date_note": "",
+    "duration_hours": 915,
+    "course_fee": 10550.0,
+    "course_fee_display": "10.550 €",
+    "exam_fee_scraped": null,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 630.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "630 €",
+      "from_tariff": true
+    },
+    "city": "Nürnberg",
+    "street": "Sieboldstraße 9",
+    "zip_code": "90411",
+    "latitude": 49.4815534,
+    "longitude": 11.1248482,
+    "availability": "available",
+    "source_url": "https://www.hwk-akademie.de/3751,0,coursedetail.html?id=629354"
   },
   {
     "chamber_slug": "hwk-mittelfranken",
@@ -63407,6 +63407,43 @@
       1,
       2
     ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "presence",
+    "start_date": "2029-02-14",
+    "end_date": "2030-11-08",
+    "start_date_note": "",
+    "duration_hours": null,
+    "course_fee": 11195.0,
+    "course_fee_display": "11.195 €",
+    "exam_fee_scraped": 1550.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 1550.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "1.550 €",
+      "from_tariff": false
+    },
+    "city": "Münster",
+    "street": "Albrecht-Thaer-Straße 9",
+    "zip_code": "48147",
+    "latitude": 51.9830337,
+    "longitude": 7.6358696,
+    "availability": "available",
+    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/kfz-techniker-meisterschule-teile-i-und-ii-teilzeit-93840#termin-2"
+  },
+  {
+    "chamber_slug": "hwk-muenster",
+    "chamber_name": "HWK Münster",
+    "chamber_region": "Nordrhein-Westfalen",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teile I + II)",
+    "parts": [
+      1,
+      2
+    ],
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
@@ -63437,43 +63474,6 @@
     "chamber_slug": "hwk-muenster",
     "chamber_name": "HWK Münster",
     "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
-    "start_date": "2029-05-16",
-    "end_date": "2031-01-31",
-    "start_date_note": "",
-    "duration_hours": null,
-    "course_fee": 11195.0,
-    "course_fee_display": "11.195 €",
-    "exam_fee_scraped": 1550.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1550.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.550 €",
-      "from_tariff": false
-    },
-    "city": "Münster",
-    "street": "Albrecht-Thaer-Straße 9",
-    "zip_code": "48147",
-    "latitude": 51.9830337,
-    "longitude": 7.6358696,
-    "availability": "available",
-    "source_url": "https://www.hbz-bildung.de/de/weiterbildung/kfz-techniker-meisterschule-teile-i-und-ii-teilzeit-93840#termin-2"
-  },
-  {
-    "chamber_slug": "hwk-muenster",
-    "chamber_name": "HWK Münster",
-    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "land-und-baumaschinenmechatroniker",
     "trade_name": "Land- und Baumaschinenmechatroniker",
     "title": "Land- und Baumaschinenmechatroniker (Teile I + II)",
@@ -63485,7 +63485,7 @@
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
     "start_date": "2027-01-11",
-    "end_date": "2027-08-06",
+    "end_date": "2027-07-23",
     "start_date_note": "",
     "duration_hours": null,
     "course_fee": 14395.0,
@@ -75619,7 +75619,7 @@
     "zip_code": "95448",
     "latitude": 49.9423427,
     "longitude": 11.599074,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-oberfranken.de/72,0,coursedetail.html?id=309190"
   },
   {
@@ -76412,7 +76412,7 @@
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
     "start_date": "2027-12-06",
-    "end_date": "2028-06-20",
+    "end_date": "2028-06-16",
     "start_date_note": "",
     "duration_hours": 860,
     "course_fee": 9900.0,
@@ -76558,7 +76558,7 @@
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
     "start_date": "2029-01-22",
-    "end_date": "2029-07-23",
+    "end_date": "2029-07-20",
     "start_date_note": "",
     "duration_hours": 860,
     "course_fee": 9900.0,
@@ -76631,8 +76631,8 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2030-02-25",
-    "end_date": "2030-08-26",
+    "start_date": "2030-03-04",
+    "end_date": "2030-08-30",
     "start_date_note": "",
     "duration_hours": 860,
     "course_fee": 9900.0,
@@ -77058,7 +77058,7 @@
     "zip_code": "95448",
     "latitude": 49.9423427,
     "longitude": 11.599074,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-oberfranken.de/72,0,coursedetail.html?id=309200"
   },
   {
@@ -77612,7 +77612,7 @@
     "zip_code": "96050",
     "latitude": 49.8918568,
     "longitude": 10.926158,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-oberfranken.de/72,0,coursedetail.html?id=310914"
   },
   {
@@ -80825,7 +80825,7 @@
     "zip_code": "26135",
     "latitude": 53.1144351,
     "longitude": 8.2605231,
-    "availability": "full",
+    "availability": "available",
     "source_url": "https://www.hwk-oldenburg.de/weiterbildung/kurse-und-seminare#/vorlage/MVK/2245?kurs=45726"
   },
   {
@@ -81629,7 +81629,7 @@
     "zip_code": "26135",
     "latitude": 53.1144351,
     "longitude": 8.2605231,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-oldenburg.de/weiterbildung/kurse-und-seminare#/vorlage/MVK/2069?kurs=43229"
   },
   {
@@ -89705,43 +89705,6 @@
     "chamber_slug": "hwk-ostmecklenburg-vorpommern",
     "chamber_name": "HWK Ostmecklenburg-Vorpommern",
     "chamber_region": "Mecklenburg-Vorpommern",
-    "trade_slug": "friseur",
-    "trade_name": "Friseur",
-    "title": "Friseur (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-02-19",
-    "end_date": "2028-02-26",
-    "start_date_note": "",
-    "duration_hours": 500,
-    "course_fee": null,
-    "course_fee_display": "—",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": null,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "",
-      "from_tariff": false
-    },
-    "city": "Rostock",
-    "street": "Schwaaner Landstrasse 8",
-    "zip_code": "18055",
-    "latitude": 54.0753091,
-    "longitude": 12.141125,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-omv.de/18,0,coursedetail.html?id=104598"
-  },
-  {
-    "chamber_slug": "hwk-ostmecklenburg-vorpommern",
-    "chamber_name": "HWK Ostmecklenburg-Vorpommern",
-    "chamber_region": "Mecklenburg-Vorpommern",
     "trade_slug": "installateur-und-heizungsbauer",
     "trade_name": "Installateur- und Heizungsbauer",
     "title": "Installateur- und Heizungsbauer (Teile I + II)",
@@ -91930,7 +91893,7 @@
     "zip_code": "33613",
     "latitude": 52.0325564,
     "longitude": 8.5354738,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=135111"
   },
   {
@@ -92405,7 +92368,7 @@
     "zip_code": "33613",
     "latitude": 52.0325564,
     "longitude": 8.5354738,
-    "availability": "full",
+    "availability": "available",
     "source_url": "https://bbz.handwerk-owl.de/3351,0,coursedetail.html?id=134490"
   },
   {
@@ -93346,7 +93309,7 @@
     "zip_code": "67065",
     "latitude": 49.4760852,
     "longitude": 8.4080881,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-installateur-und-heizungsbauer-teile-i-ii-51,0,coursedetail.html?id=110030&search-onr=51&img=5"
   },
   {
@@ -96144,43 +96107,6 @@
     "longitude": 9.059163,
     "availability": "available",
     "source_url": "https://www.hwk-reutlingen.de/seminar/t-mv-i-ii_elo-tz/#kurs-14"
-  },
-  {
-    "chamber_slug": "hwk-reutlingen",
-    "chamber_name": "HWK Reutlingen",
-    "chamber_region": "Baden-Württemberg",
-    "trade_slug": "elektrotechniker",
-    "trade_name": "Elektrotechniker",
-    "title": "Elektrotechniker (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
-    "start_date": "2029-05-14",
-    "end_date": "2030-03-30",
-    "start_date_note": "",
-    "duration_hours": 980,
-    "course_fee": 12500.0,
-    "course_fee_display": "12.500 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 650.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "650 €",
-      "from_tariff": true
-    },
-    "city": "Tübingen",
-    "street": "Raichbergstraße 87",
-    "zip_code": "72072",
-    "latitude": 48.5004109,
-    "longitude": 9.059163,
-    "availability": "available",
-    "source_url": "https://www.hwk-reutlingen.de/seminar/t-mv-i-ii_elo-tz/#kurs-15"
   },
   {
     "chamber_slug": "hwk-reutlingen",
@@ -99653,15 +99579,15 @@
     "end_date": "2028-10-01",
     "start_date_note": "",
     "duration_hours": 193,
-    "course_fee": 2710.0,
-    "course_fee_display": "2.710 €",
-    "exam_fee_scraped": 990.0,
+    "course_fee": null,
+    "course_fee_display": "—",
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 990.0,
+      "fee": null,
       "fee_max": null,
       "qualifier": "",
-      "display": "990 €",
+      "display": "",
       "from_tariff": false
     },
     "city": "Saarbrücken",
@@ -99689,15 +99615,15 @@
     "end_date": "2030-02-18",
     "start_date_note": "",
     "duration_hours": 193,
-    "course_fee": 2710.0,
-    "course_fee_display": "2.710 €",
-    "exam_fee_scraped": 990.0,
+    "course_fee": null,
+    "course_fee_display": "—",
+    "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": 990.0,
+      "fee": null,
       "fee_max": null,
       "qualifier": "",
-      "display": "990 €",
+      "display": "",
       "from_tariff": false
     },
     "city": "Saarbrücken",
@@ -102474,7 +102400,7 @@
     "zip_code": "87435",
     "latitude": 47.7174731,
     "longitude": 10.3185888,
-    "availability": "full",
+    "availability": "available",
     "source_url": "https://www.bildungschwaben.de/3711,0,coursedetail.html?id=390742"
   },
   {
@@ -103990,7 +103916,7 @@
     "zip_code": "87435",
     "latitude": 47.7174731,
     "longitude": 10.3185888,
-    "availability": "full",
+    "availability": "unknown",
     "source_url": "https://www.bildungschwaben.de/3711,0,coursedetail.html?id=378790"
   },
   {
@@ -105740,42 +105666,6 @@
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
-    "start_date": "2027-01-22",
-    "end_date": "2027-08-28",
-    "start_date_note": "",
-    "duration_hours": 280,
-    "course_fee": 1800.0,
-    "course_fee_display": "1.800 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 200.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "200 €",
-      "from_tariff": true
-    },
-    "city": "Güstrow",
-    "street": "Neukruger Str. 1",
-    "zip_code": "18273",
-    "latitude": 53.8018541,
-    "longitude": 12.1839419,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=86315"
-  },
-  {
-    "chamber_slug": "hwk-schwerin",
-    "chamber_name": "HWK Schwerin",
-    "chamber_region": "Mecklenburg-Vorpommern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht (Teil III)",
-    "parts": [
-      3
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
     "start_date": "2027-02-19",
     "end_date": "2027-09-25",
     "start_date_note": "",
@@ -106208,48 +106098,12 @@
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
-    "start_date": "2028-01-21",
-    "end_date": "2028-08-26",
-    "start_date_note": "",
-    "duration_hours": 280,
-    "course_fee": null,
-    "course_fee_display": "—",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 200.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "200 €",
-      "from_tariff": true
-    },
-    "city": "Güstrow",
-    "street": "Neukruger Str. 1",
-    "zip_code": "18273",
-    "latitude": 53.8018541,
-    "longitude": 12.1839419,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=88762"
-  },
-  {
-    "chamber_slug": "hwk-schwerin",
-    "chamber_name": "HWK Schwerin",
-    "chamber_region": "Mecklenburg-Vorpommern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht (Teil III)",
-    "parts": [
-      3
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
     "start_date": "2028-02-25",
     "end_date": "2028-09-30",
     "start_date_note": "",
     "duration_hours": 280,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 1980.0,
+    "course_fee_display": "1.980 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -106264,7 +106118,7 @@
     "zip_code": "19061",
     "latitude": 53.5721017,
     "longitude": 11.3867432,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=88768"
   },
   {
@@ -106428,8 +106282,8 @@
     "end_date": "2029-03-02",
     "start_date_note": "",
     "duration_hours": 280,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 1980.0,
+    "course_fee_display": "1.980 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -106444,7 +106298,7 @@
     "zip_code": "19061",
     "latitude": 53.5721017,
     "longitude": 11.3867432,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=88780"
   },
   {
@@ -106680,8 +106534,8 @@
     "end_date": "2029-08-25",
     "start_date_note": "",
     "duration_hours": 280,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 2160.0,
+    "course_fee_display": "2.160 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -106696,7 +106550,7 @@
     "zip_code": "18273",
     "latitude": 53.8018541,
     "longitude": 12.1839419,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=88801"
   },
   {
@@ -106716,8 +106570,8 @@
     "end_date": "2029-09-28",
     "start_date_note": "",
     "duration_hours": 280,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 2160.0,
+    "course_fee_display": "2.160 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -106732,7 +106586,7 @@
     "zip_code": "19061",
     "latitude": 53.5721017,
     "longitude": 11.3867432,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=88807"
   },
   {
@@ -106896,8 +106750,8 @@
     "end_date": "2030-03-02",
     "start_date_note": "",
     "duration_hours": 280,
-    "course_fee": null,
-    "course_fee_display": "—",
+    "course_fee": 2160.0,
+    "course_fee_display": "2.160 €",
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
@@ -106912,7 +106766,7 @@
     "zip_code": "19061",
     "latitude": 53.5721017,
     "longitude": 11.3867432,
-    "availability": "unknown",
+    "availability": "available",
     "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=88821"
   },
   {
@@ -113020,7 +112874,7 @@
     "zip_code": "54292",
     "latitude": 49.7754619,
     "longitude": 6.6805129,
-    "availability": "available",
+    "availability": "waitlist",
     "source_url": "https://www.hwk-trier.de/kurse/teil-iii-wirtschaft-und-recht-54,0,coursedetail.html?id=60614&search-onr=54&img=1"
   },
   {
@@ -113905,43 +113759,6 @@
     "longitude": 9.9563226,
     "availability": "available",
     "source_url": "https://www.bildungsakademie-ulm.de/seminar/1-mv-kfz-teil-ii-tz/#kurs-1-MV-KFZ-Teil"
-  },
-  {
-    "chamber_slug": "hwk-ulm",
-    "chamber_name": "HWK Ulm",
-    "chamber_region": "Baden-Württemberg",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teile I + II)",
-    "parts": [
-      1,
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-01-11",
-    "end_date": "2027-12-18",
-    "start_date_note": "",
-    "duration_hours": 850,
-    "course_fee": 7450.0,
-    "course_fee_display": "7.450 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 1185.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "1.185 €",
-      "from_tariff": true
-    },
-    "city": "Ulm",
-    "street": "Köllestraße 55",
-    "zip_code": "89077",
-    "latitude": 48.3856229,
-    "longitude": 9.9563226,
-    "availability": "full",
-    "source_url": "https://www.bildungsakademie-ulm.de/seminar/1-mv-kfz-tz/#kurs-1-MV-KFZ-TZ"
   },
   {
     "chamber_slug": "hwk-ulm",
@@ -117143,8 +116960,8 @@
     "format": "full_time",
     "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2029-11-12",
-    "end_date": "2030-02-01",
+    "start_date": "2029-10-29",
+    "end_date": "2030-01-18",
     "start_date_note": "",
     "duration_hours": 355,
     "course_fee": 3035.0,
@@ -118478,7 +118295,7 @@
     "zip_code": "35576",
     "latitude": 50.5548159,
     "longitude": 8.4921662,
-    "availability": "waitlist",
+    "availability": "available",
     "source_url": "https://www.hwk-wiesbaden.de/kurse/ausbildereignungspruefung-vollzeit-44,0,coursedetail.html?id=113233&search-onr=44&img=14"
   },
   {
