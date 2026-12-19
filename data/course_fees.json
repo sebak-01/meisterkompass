@@ -95,17 +95,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-mittelfranken",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3,
-      4
-    ],
-    "fee": 3200.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-muenster",
     "trade_slug": "fleischer",
     "parts": [
@@ -467,16 +456,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-hannover",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2330.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-koblenz",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -528,7 +507,7 @@
       4
     ],
     "fee": 2865.0,
-    "exam_fee_scraped": 330.0,
+    "exam_fee_scraped": 312.0,
     "is_generic": true
   },
   {
@@ -642,17 +621,6 @@
       2
     ],
     "fee": 4150.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-mannheim",
-    "trade_slug": "maler-und-lackierer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10500.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -970,13 +938,14 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-oberfranken",
+    "chamber_slug": "hwk-mittelfranken",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
-      3
+      3,
+      4
     ],
-    "fee": 2490.0,
-    "exam_fee_scraped": 250.0,
+    "fee": 3200.0,
+    "exam_fee_scraped": null,
     "is_generic": true
   },
   {
@@ -1093,6 +1062,16 @@
     "fee": 11499.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-karlsruhe",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 1950.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -1276,16 +1255,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-ostmecklenburg-vorpommern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 1724.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-rheinhessen",
     "trade_slug": "horakustiker",
     "parts": [
@@ -1335,6 +1304,16 @@
       3
     ],
     "fee": 1790.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
+    "chamber_slug": "hwk-hannover",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2330.0,
     "exam_fee_scraped": null,
     "is_generic": true
   },
@@ -1474,17 +1453,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "maler-und-lackierer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7100.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-koeln",
     "trade_slug": "fliesen-platten-und-mosaikleger",
     "parts": [
@@ -1582,6 +1550,16 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-oberfranken",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2490.0,
+    "exam_fee_scraped": 250.0,
+    "is_generic": true
+  },
+  {
     "chamber_slug": "hwk-hamburg",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -1611,6 +1589,17 @@
     ],
     "fee": 4490.0,
     "exam_fee_scraped": 1425.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "maler-und-lackierer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 7120.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -2325,17 +2314,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "fleischer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 5090.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-koblenz",
     "trade_slug": "fliesen-platten-und-mosaikleger",
     "parts": [
@@ -2541,6 +2519,16 @@
     "fee": 12395.0,
     "exam_fee_scraped": 2300.0,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-ostmecklenburg-vorpommern",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 1724.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-pfalz",
@@ -4187,28 +4175,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "feinwerkmechaniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9086.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "metallbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9086.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-muenster",
     "trade_slug": "zahntechniker",
     "parts": [
@@ -5480,7 +5446,7 @@
   },
   {
     "chamber_slug": "hwk-pfalz",
-    "trade_slug": "kfz-techniker",
+    "trade_slug": "im-kraftfahrzeugtechniker-handerk",
     "parts": [
       2
     ],
@@ -6816,6 +6782,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-mannheim",
+    "trade_slug": "maler-und-lackierer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 10500.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-dresden",
     "trade_slug": "installateur-und-heizungsbauer",
     "parts": [
@@ -7781,6 +7758,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "metallbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9086.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -7811,16 +7799,6 @@
     "fee": 5990.0,
     "exam_fee_scraped": 1665.0,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-karlsruhe",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 1820.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-karlsruhe",
