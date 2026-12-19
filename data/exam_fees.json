@@ -431,7 +431,7 @@
           "qualifier": ""
         },
         "4": {
-          "fee": 420.0,
+          "fee": 205.0,
           "fee_max": null,
           "qualifier": ""
         }
@@ -1498,7 +1498,7 @@
       },
       "friseur": {
         "1,2": {
-          "fee": 1525.0,
+          "fee": 1375.0,
           "fee_max": null,
           "qualifier": "ca."
         }
@@ -1759,7 +1759,7 @@
           "qualifier": ""
         },
         "4": {
-          "fee": 300.0,
+          "fee": 640.0,
           "fee_max": null,
           "qualifier": ""
         }
@@ -1870,6 +1870,13 @@
       "tischler": {
         "1,2": {
           "fee": 1390.0,
+          "fee_max": null,
+          "qualifier": ""
+        }
+      },
+      "zahntechniker": {
+        "1,2": {
+          "fee": 2370.0,
           "fee_max": null,
           "qualifier": ""
         }
@@ -2047,7 +2054,7 @@
       },
       "fleischer": {
         "1,2": {
-          "fee": 715.0,
+          "fee": 830.0,
           "fee_max": null,
           "qualifier": ""
         }
@@ -2068,7 +2075,7 @@
       },
       "maurer-und-betonbauer": {
         "1,2": {
-          "fee": 770.0,
+          "fee": 830.0,
           "fee_max": null,
           "qualifier": ""
         }
@@ -2330,7 +2337,7 @@
           "qualifier": ""
         },
         "3,4": {
-          "fee": 330.0,
+          "fee": 312.0,
           "fee_max": null,
           "qualifier": ""
         }
@@ -4070,7 +4077,7 @@
       },
       "kfz-techniker": {
         "1,2,3,4": {
-          "fee": 1435.0,
+          "fee": 1400.0,
           "fee_max": null,
           "qualifier": ""
         }
