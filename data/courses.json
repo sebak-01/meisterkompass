@@ -13713,78 +13713,6 @@
     "chamber_slug": "hwk-dortmund",
     "chamber_name": "HWK Dortmund",
     "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil I)",
-    "parts": [
-      1
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "online",
-    "start_date": null,
-    "end_date": null,
-    "start_date_note": "",
-    "duration_hours": 336,
-    "course_fee": 3730.0,
-    "course_fee_display": "3.730 €",
-    "exam_fee_scraped": 854.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 854.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "854 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-berufsbegleitender-lehrgang-meistervorbereitung-teil-i/#termin-2"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
-    "trade_slug": "kfz-techniker",
-    "trade_name": "Kfz.-Techniker",
-    "title": "Kfz.-Techniker (Teil II)",
-    "parts": [
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "online",
-    "start_date": null,
-    "end_date": null,
-    "start_date_note": "",
-    "duration_hours": 540,
-    "course_fee": 4220.0,
-    "course_fee_display": "4.220 €",
-    "exam_fee_scraped": 255.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 255.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "255 €",
-      "from_tariff": false
-    },
-    "city": "Dortmund",
-    "street": "Schützenstraße 32-34",
-    "zip_code": "44147",
-    "latitude": 51.5206367,
-    "longitude": 7.4529522,
-    "availability": "unknown",
-    "source_url": "https://www.hwk-do.de/event/seminar/weiterbildungsdatenbanken/kfz-techniker-in-teilzeit-lehrgangmeistervorbereitung-teil-ii/#termin-2"
-  },
-  {
-    "chamber_slug": "hwk-dortmund",
-    "chamber_name": "HWK Dortmund",
-    "chamber_region": "Nordrhein-Westfalen",
     "trade_slug": "metallbauer",
     "trade_name": "Metallbauer",
     "title": "Metallbauer (Teile I + II)",
@@ -17341,8 +17269,8 @@
     "parts": [
       3
     ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
+    "format": "part_time",
+    "format_display": "Teilzeit",
     "teaching_mode": "presence",
     "start_date": "2027-01-06",
     "end_date": "2027-03-11",
@@ -32538,10 +32466,10 @@
     "parts": [
       3
     ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
+    "format": "full_time",
+    "format_display": "Vollzeit",
     "teaching_mode": "presence",
-    "start_date": "2027-02-01",
+    "start_date": "2027-01-30",
     "end_date": "2027-07-19",
     "start_date_note": "",
     "duration_hours": 240,
@@ -105737,42 +105665,6 @@
     "chamber_region": "Mecklenburg-Vorpommern",
     "trade_slug": "allgemein-teil-iii-iv",
     "trade_name": "Wirtschaft, Recht, Pädagogik",
-    "title": "Wirtschaft und Recht (Teil III)",
-    "parts": [
-      3
-    ],
-    "format": "full_time",
-    "format_display": "Vollzeit",
-    "teaching_mode": "presence",
-    "start_date": "2027-01-06",
-    "end_date": "2027-02-26",
-    "start_date_note": "",
-    "duration_hours": 280,
-    "course_fee": 1800.0,
-    "course_fee_display": "1.800 €",
-    "exam_fee_scraped": null,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 200.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "200 €",
-      "from_tariff": true
-    },
-    "city": "Schwerin",
-    "street": "Werkstraße 600",
-    "zip_code": "19061",
-    "latitude": 53.5721017,
-    "longitude": 11.3867432,
-    "availability": "full",
-    "source_url": "https://www.hwk-schwerin.de/19,0,coursedetail.html?id=86306"
-  },
-  {
-    "chamber_slug": "hwk-schwerin",
-    "chamber_name": "HWK Schwerin",
-    "chamber_region": "Mecklenburg-Vorpommern",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "trade_name": "Wirtschaft, Recht, Pädagogik",
     "title": "Berufs- und Arbeitspädagogik (Teil IV)",
     "parts": [
       4
@@ -108445,7 +108337,7 @@
     "zip_code": "98530",
     "latitude": 50.707055,
     "longitude": 10.891878,
-    "availability": "available",
+    "availability": "full",
     "source_url": "https://www.hwk-suedthueringen.de/seminar/m_ihb_we/#kurs-207956"
   },
   {
