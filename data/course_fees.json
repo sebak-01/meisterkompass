@@ -1,16 +1,5 @@
 [
   {
-    "chamber_slug": "hwk-aachen",
-    "trade_slug": "fahrzeuglackierer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 10600.0,
-    "exam_fee_scraped": 610.0,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-cottbus",
     "trade_slug": "kfz-techniker",
     "parts": [
@@ -91,6 +80,17 @@
       4
     ],
     "fee": 996.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
+  },
+  {
+    "chamber_slug": "hwk-mittelfranken",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3,
+      4
+    ],
+    "fee": 3200.0,
     "exam_fee_scraped": null,
     "is_generic": true
   },
@@ -507,7 +507,7 @@
       4
     ],
     "fee": 2865.0,
-    "exam_fee_scraped": 312.0,
+    "exam_fee_scraped": 330.0,
     "is_generic": true
   },
   {
@@ -574,17 +574,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-schwaben",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3,
-      4
-    ],
-    "fee": 3100.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-suedwestfalen",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -634,6 +623,17 @@
     "fee": 5130.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-schwaben",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3,
+      4
+    ],
+    "fee": 3100.0,
+    "exam_fee_scraped": null,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-duesseldorf",
@@ -738,6 +738,16 @@
     "fee": 9975.0,
     "exam_fee_scraped": null,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-koeln",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2250.0,
+    "exam_fee_scraped": 360.0,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -938,17 +948,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-mittelfranken",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3,
-      4
-    ],
-    "fee": 3200.0,
-    "exam_fee_scraped": null,
-    "is_generic": true
-  },
-  {
     "chamber_slug": "hwk-mannheim",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -989,16 +988,6 @@
     "fee": 7310.0,
     "exam_fee_scraped": null,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-koeln",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2250.0,
-    "exam_fee_scraped": 360.0,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-braunschweig-lueneburg-stade",
@@ -1453,17 +1442,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "maler-und-lackierer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7100.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-koeln",
     "trade_slug": "fliesen-platten-und-mosaikleger",
     "parts": [
@@ -1515,17 +1493,6 @@
     "fee": 2640.0,
     "exam_fee_scraped": 990.0,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-heilbronn-franken",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3,
-      4
-    ],
-    "fee": 2090.0,
-    "exam_fee_scraped": 400.0,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-suedwestfalen",
@@ -1600,6 +1567,17 @@
     ],
     "fee": 4490.0,
     "exam_fee_scraped": 1425.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "maler-und-lackierer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 7120.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -2261,6 +2239,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
+    "trade_slug": "kfz-techniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9140.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-stuttgart",
     "trade_slug": "karosserie-und-fahrzeugbauer",
     "parts": [
@@ -2314,17 +2303,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "fleischer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 5090.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-koblenz",
     "trade_slug": "fliesen-platten-und-mosaikleger",
     "parts": [
@@ -2333,19 +2311,6 @@
     ],
     "fee": 7190.0,
     "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-unterfranken",
-    "trade_slug": "karosserie-und-fahrzeugbauer",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 16225.0,
-    "exam_fee_scraped": 1450.0,
     "is_generic": false
   },
   {
@@ -2398,6 +2363,16 @@
     ],
     "fee": 11200.0,
     "exam_fee_scraped": 680.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-bremen",
+    "trade_slug": "kfz-techniker",
+    "parts": [
+      2
+    ],
+    "fee": 5300.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -2495,6 +2470,17 @@
       2
     ],
     "fee": 6380.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-bremen",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8900.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -3217,7 +3203,7 @@
       2
     ],
     "fee": 7900.0,
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -3496,7 +3482,7 @@
       2
     ],
     "fee": 10200.0,
-    "exam_fee_scraped": 840.0,
+    "exam_fee_scraped": 1050.0,
     "is_generic": false
   },
   {
@@ -3670,7 +3656,7 @@
       2
     ],
     "fee": 12200.0,
-    "exam_fee_scraped": 1670.0,
+    "exam_fee_scraped": 2000.0,
     "is_generic": false
   },
   {
@@ -3809,7 +3795,7 @@
       2
     ],
     "fee": 12400.0,
-    "exam_fee_scraped": 1470.0,
+    "exam_fee_scraped": 1500.0,
     "is_generic": false
   },
   {
@@ -3853,29 +3839,7 @@
       2
     ],
     "fee": 11000.0,
-    "exam_fee_scraped": 1430.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-ostthueringen-gera",
-    "trade_slug": "dachdecker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9450.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-ostthueringen-gera",
-    "trade_slug": "zimmerer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9150.0,
-    "exam_fee_scraped": null,
+    "exam_fee_scraped": 1500.0,
     "is_generic": false
   },
   {
@@ -3934,6 +3898,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-heilbronn-franken",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3,
+      4
+    ],
+    "fee": 2090.0,
+    "exam_fee_scraped": 400.0,
+    "is_generic": true
+  },
+  {
     "chamber_slug": "hwk-kassel",
     "trade_slug": "land-und-baumaschinenmechatroniker",
     "parts": [
@@ -3979,17 +3954,6 @@
   },
   {
     "chamber_slug": "hwk-niederbayern-oberpfalz",
-    "trade_slug": "orthopadietechniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 13310.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-niederbayern-oberpfalz",
     "trade_slug": "feinwerkmechaniker",
     "parts": [
       1,
@@ -4007,7 +3971,7 @@
       2
     ],
     "fee": 8800.0,
-    "exam_fee_scraped": 1220.0,
+    "exam_fee_scraped": 1240.0,
     "is_generic": false
   },
   {
@@ -4051,17 +4015,6 @@
       2
     ],
     "fee": 10650.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-ostwestfalen-lippe-zu-bielefeld",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9140.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -4171,28 +4124,6 @@
       2
     ],
     "fee": 8200.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "feinwerkmechaniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9086.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "metallbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9086.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -4409,7 +4340,7 @@
       2
     ],
     "fee": 8700.0,
-    "exam_fee_scraped": 770.0,
+    "exam_fee_scraped": 810.0,
     "is_generic": false
   },
   {
@@ -4738,16 +4669,6 @@
     "is_generic": false
   },
   {
-    "chamber_slug": "hwk-bremen",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      2
-    ],
-    "fee": 5600.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-duesseldorf",
     "trade_slug": "tischler",
     "parts": [
@@ -4823,7 +4744,7 @@
       2
     ],
     "fee": 11400.0,
-    "exam_fee_scraped": 1530.0,
+    "exam_fee_scraped": 1800.0,
     "is_generic": false
   },
   {
@@ -4834,7 +4755,7 @@
       2
     ],
     "fee": 11400.0,
-    "exam_fee_scraped": 1530.0,
+    "exam_fee_scraped": 1800.0,
     "is_generic": false
   },
   {
@@ -4899,17 +4820,6 @@
       2
     ],
     "fee": 11275.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-bremen",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9500.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -5030,7 +4940,7 @@
       2
     ],
     "fee": 4000.0,
-    "exam_fee_scraped": 610.0,
+    "exam_fee_scraped": 630.0,
     "is_generic": false
   },
   {
@@ -5094,7 +5004,7 @@
       2
     ],
     "fee": 12500.0,
-    "exam_fee_scraped": 1575.0,
+    "exam_fee_scraped": 2400.0,
     "is_generic": false
   },
   {
@@ -5148,7 +5058,7 @@
       2
     ],
     "fee": 10500.0,
-    "exam_fee_scraped": 1470.0,
+    "exam_fee_scraped": 1800.0,
     "is_generic": false
   },
   {
@@ -5159,7 +5069,7 @@
       2
     ],
     "fee": 10500.0,
-    "exam_fee_scraped": 1470.0,
+    "exam_fee_scraped": 1800.0,
     "is_generic": false
   },
   {
@@ -5227,7 +5137,7 @@
       2
     ],
     "fee": 13500.0,
-    "exam_fee_scraped": 1670.0,
+    "exam_fee_scraped": 1750.0,
     "is_generic": false
   },
   {
@@ -5388,6 +5298,19 @@
     ],
     "fee": 4810.0,
     "exam_fee_scraped": 990.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-unterfranken",
+    "trade_slug": "karosserie-und-fahrzeugbauer",
+    "parts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fee": 16710.0,
+    "exam_fee_scraped": 1450.0,
     "is_generic": false
   },
   {
@@ -6006,7 +5929,7 @@
       2
     ],
     "fee": 9900.0,
-    "exam_fee_scraped": 1210.0,
+    "exam_fee_scraped": 1240.0,
     "is_generic": false
   },
   {
@@ -6038,7 +5961,7 @@
       2
     ],
     "fee": 10000.0,
-    "exam_fee_scraped": 1430.0,
+    "exam_fee_scraped": 1630.0,
     "is_generic": false
   },
   {
@@ -6049,7 +5972,7 @@
       2
     ],
     "fee": 9200.0,
-    "exam_fee_scraped": 1300.0,
+    "exam_fee_scraped": 1590.0,
     "is_generic": false
   },
   {
@@ -6060,7 +5983,7 @@
       2
     ],
     "fee": 14200.0,
-    "exam_fee_scraped": 1670.0,
+    "exam_fee_scraped": 1750.0,
     "is_generic": false
   },
   {
@@ -6081,7 +6004,7 @@
       2
     ],
     "fee": 8250.0,
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -6179,7 +6102,7 @@
       2
     ],
     "fee": 10600.0,
-    "exam_fee_scraped": 1430.0,
+    "exam_fee_scraped": 1700.0,
     "is_generic": false
   },
   {
@@ -6190,7 +6113,7 @@
       2
     ],
     "fee": 12200.0,
-    "exam_fee_scraped": 1340.0,
+    "exam_fee_scraped": 1650.0,
     "is_generic": false
   },
   {
@@ -6243,17 +6166,6 @@
       1
     ],
     "fee": 4290.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-schwaben",
-    "trade_slug": "elektrotechniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 8300.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -6400,6 +6312,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-schwaben",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8300.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-saarland",
     "trade_slug": "installateur-und-heizungsbauer",
     "parts": [
@@ -6407,6 +6330,17 @@
     ],
     "fee": 3035.0,
     "exam_fee_scraped": 990.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-aachen",
+    "trade_slug": "fahrzeuglackierer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 10600.0,
+    "exam_fee_scraped": 610.0,
     "is_generic": false
   },
   {
@@ -7571,6 +7505,17 @@
   },
   {
     "chamber_slug": "hwk-niederbayern-oberpfalz",
+    "trade_slug": "orthopadietechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 13310.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-niederbayern-oberpfalz",
     "trade_slug": "konditor",
     "parts": [
       1,
@@ -7791,6 +7736,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "metallbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9086.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-osnabrueck-emsland-grafschaft-bentheim",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -7832,6 +7788,28 @@
       4
     ],
     "fee": 8100.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-ostthueringen-gera",
+    "trade_slug": "dachdecker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8710.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-ostthueringen-gera",
+    "trade_slug": "zimmerer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 8420.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
