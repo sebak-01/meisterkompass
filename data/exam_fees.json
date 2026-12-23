@@ -3105,13 +3105,6 @@
           "qualifier": ""
         }
       },
-      "elektrotechniker": {
-        "1,2": {
-          "fee": 1600.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
       "fliesen-platten-und-mosaikleger": {
         "2": {
           "fee": 400.0,
@@ -3122,32 +3115,6 @@
       "im-kraftfahrzeugtechniker-handerk": {
         "2": {
           "fee": 600.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
-      "informationstechniker": {
-        "1,2": {
-          "fee": 1100.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
-      "installateur-und-heizungsbauer": {
-        "1,2": {
-          "fee": 1000.0,
-          "fee_max": null,
-          "qualifier": ""
-        },
-        "2": {
-          "fee": 400.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
-      "land-und-baumaschinenmechatroniker": {
-        "1": {
-          "fee": 1100.0,
           "fee_max": null,
           "qualifier": ""
         }
