@@ -2644,7 +2644,7 @@
       },
       "kfz-techniker": {
         "1": {
-          "fee": 770.0,
+          "fee": 800.0,
           "fee_max": null,
           "qualifier": ""
         },
@@ -3509,21 +3509,7 @@
           "qualifier": ""
         }
       },
-      "land-und-baumaschinenmechatroniker": {
-        "1,2": {
-          "fee": 500.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
       "maler-und-lackierer": {
-        "1,2": {
-          "fee": 500.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
-      "tischler": {
         "1,2": {
           "fee": 500.0,
           "fee_max": null,

@@ -477,7 +477,7 @@
       4
     ],
     "fee": 2865.0,
-    "exam_fee_scraped": 330.0,
+    "exam_fee_scraped": 312.0,
     "is_generic": true
   },
   {
@@ -718,16 +718,6 @@
     "fee": 9975.0,
     "exam_fee_scraped": null,
     "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-koeln",
-    "trade_slug": "allgemein-teil-iii-iv",
-    "parts": [
-      3
-    ],
-    "fee": 2250.0,
-    "exam_fee_scraped": 360.0,
-    "is_generic": true
   },
   {
     "chamber_slug": "hwk-muenster",
@@ -1020,6 +1010,16 @@
     "fee": 4534.0,
     "exam_fee_scraped": 1100.0,
     "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-koeln",
+    "trade_slug": "allgemein-teil-iii-iv",
+    "parts": [
+      3
+    ],
+    "fee": 2250.0,
+    "exam_fee_scraped": 360.0,
+    "is_generic": true
   },
   {
     "chamber_slug": "hwk-hildesheim-suedniedersachsen",
@@ -2493,6 +2493,17 @@
     ],
     "fee": 9490.0,
     "exam_fee_scraped": 730.0,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-flensburg",
+    "trade_slug": "friseur",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 5200.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -5452,7 +5463,7 @@
       2
     ],
     "fee": 7750.0,
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -5483,7 +5494,7 @@
       1
     ],
     "fee": 5400.0,
-    "exam_fee_scraped": 770.0,
+    "exam_fee_scraped": 800.0,
     "is_generic": false
   },
   {
@@ -6288,7 +6299,7 @@
       2
     ],
     "fee": 8800.0,
-    "exam_fee_scraped": 500.0,
+    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -6702,19 +6713,6 @@
     ],
     "fee": 10304.0,
     "exam_fee_scraped": 1650.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-stuttgart",
-    "trade_slug": "backer",
-    "parts": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "fee": 4950.0,
-    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
@@ -7779,17 +7777,6 @@
     ],
     "fee": 6100.0,
     "exam_fee_scraped": 1100.0,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-flensburg",
-    "trade_slug": "friseur",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 5200.0,
-    "exam_fee_scraped": null,
     "is_generic": false
   },
   {
