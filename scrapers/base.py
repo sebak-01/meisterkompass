@@ -153,9 +153,41 @@ def _lehrgangsort_from_soup(soup: BeautifulSoup) -> tuple[str, str] | None:
     return None
 
 
+_KFZ_TECHNIKER_TITLE_RE = re.compile(
+    r"kraftfahrzeugtechnik(?:er)?|kfz\.?\s*[-–]?\s*technik(?:er)?",
+    re.IGNORECASE,
+)
+
+
+def is_kfz_techniker_title(title: str | None) -> bool:
+    """Return True when a course title names the Kfz.-Techniker trade."""
+    return bool(title and _KFZ_TECHNIKER_TITLE_RE.search(title))
+
+
+def _normalize_trade_label(trade_name: str) -> str:
+    cleaned = trade_name.strip()
+    cleaned = re.sub(r"^im\s+", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s*[-–]\s*$", "", cleaned).strip()
+    cleaned = re.sub(
+        r"\s*[-–]?\s*(?:handwerk|handerk)$",
+        "",
+        cleaned,
+        flags=re.IGNORECASE,
+    ).strip()
+    return cleaned or trade_name.strip()
+
+
 def canonicalize_trade_name(trade_name: str) -> str:
     """Map alternate chamber trade labels to the canonical display name."""
-    return TRADE_CANONICAL_ALIASES.get(trade_name.lower(), trade_name)
+    original = trade_name.strip()
+    cleaned = _normalize_trade_label(original)
+    if is_kfz_techniker_title(cleaned):
+        return "Kfz.-Techniker"
+    return (
+        TRADE_CANONICAL_ALIASES.get(cleaned.lower())
+        or TRADE_CANONICAL_ALIASES.get(original.lower())
+        or cleaned
+    )
 
 
 def normalize_trade(trade_name: str | None) -> tuple[str, str]:

@@ -54,6 +54,27 @@ class TradeNormalizationTests(unittest.TestCase):
         self.assertEqual(rec["trade_slug"], "konditor")
         self.assertEqual(rec["title"], "Konditor (Teile I + II)")
 
+    def test_kfz_techniker_title_variants_map_to_canonical_trade(self):
+        for label in (
+            "im Kraftfahrzeugtechniker-Handerk -",
+            "Kraftfahrzeugtechniker",
+            "Kraftfahrzeugtechnik",
+            "Kfz.-Techniker",
+            "Kfz-Techniker",
+            "KFZ Techniker",
+            "Kfz.-Techniker/in",
+        ):
+            with self.subTest(label=label):
+                self.assertEqual(canonicalize_trade_name(label), "Kfz.-Techniker")
+                self.assertEqual(
+                    normalize_trade(label),
+                    ("kfz-techniker", "Kfz.-Techniker"),
+                )
+
+    def test_non_kfz_techniker_trades_are_not_relabelled(self):
+        self.assertEqual(canonicalize_trade_name("Kfz-Mechaniker"), "Kfz-Mechaniker")
+        self.assertNotEqual(canonicalize_trade_name("Kfz-Handwerk"), "Kfz.-Techniker")
+
 
 class GermanAmountTests(unittest.TestCase):
     def test_thousands_dot_is_a_separator_not_a_decimal_point(self):

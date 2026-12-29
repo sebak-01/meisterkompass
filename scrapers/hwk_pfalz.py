@@ -32,7 +32,14 @@ import re
 
 from bs4 import BeautifulSoup, Tag
 
-from .base import BaseScraper, RawCourseOffer, build_course_title, city_between, german_amount
+from .base import (
+    BaseScraper,
+    RawCourseOffer,
+    build_course_title,
+    canonicalize_trade_name,
+    city_between,
+    german_amount,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -55,10 +62,11 @@ ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4}
 
 # "Meistervorbereitung Teile III - IV"
 # "Meistervorbereitung Kraftfahrzeugtechniker Teil II"
+# "Meistervorbereitung im Kraftfahrzeugtechniker-Handerk - Teil II"
 # "Meistervorbereitung Elektrotechniker Teile I - II"
 PFALZ_TITLE_RE = re.compile(
     r"^Meistervorbereitung\s+"
-    r"(?P<trade>.*?)\s*"
+    r"(?P<trade>.*?)\s*(?:[-–]\s*)?"
     r"Teile?\s+(?P<parts>(?:IV|III|II|I)(?:\s*[-–]\s*(?:IV|III|II|I))*)",
     re.IGNORECASE,
 )
@@ -99,7 +107,11 @@ def parse_pfalz_title(raw_title: str) -> tuple[list[int], str | None]:
         return [], None
 
     trade_raw = m.group("trade").strip()
-    trade_name = TRADE_ALIASES.get(trade_raw, trade_raw) if trade_raw else None
+    if trade_raw:
+        trade_name = canonicalize_trade_name(trade_raw)
+        trade_name = TRADE_ALIASES.get(trade_name, trade_name)
+    else:
+        trade_name = None
 
     parts = []
     for token in re.split(r"\s*[-–]\s*", m.group("parts")):

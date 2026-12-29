@@ -93255,6 +93255,42 @@
     "format": "part_time",
     "format_display": "Teilzeit",
     "teaching_mode": "presence",
+    "start_date": "2028-08-25",
+    "end_date": "2029-12-15",
+    "start_date_note": "",
+    "duration_hours": 620,
+    "course_fee": 4000.0,
+    "course_fee_display": "4.000 €",
+    "exam_fee_scraped": 600.0,
+    "exam_fee_qualifier": "",
+    "exam_fee": {
+      "fee": 600.0,
+      "fee_max": null,
+      "qualifier": "",
+      "display": "600 €",
+      "from_tariff": false
+    },
+    "city": "Kaiserslautern",
+    "street": "Am Altenhof 15",
+    "zip_code": "67655",
+    "latitude": 49.444007,
+    "longitude": 7.7687411,
+    "availability": "available",
+    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-im-kraftfahrzeugtechniker-handerk-teil-ii-51,0,coursedetail.html?id=107662&search-onr=51&img=19"
+  },
+  {
+    "chamber_slug": "hwk-pfalz",
+    "chamber_name": "HWK der Pfalz",
+    "chamber_region": "Rheinland-Pfalz",
+    "trade_slug": "kfz-techniker",
+    "trade_name": "Kfz.-Techniker",
+    "title": "Kfz.-Techniker (Teil II)",
+    "parts": [
+      2
+    ],
+    "format": "part_time",
+    "format_display": "Teilzeit",
+    "teaching_mode": "presence",
     "start_date": "2030-09-14",
     "end_date": "2031-12-13",
     "start_date_note": "",
@@ -93264,11 +93300,11 @@
     "exam_fee_scraped": null,
     "exam_fee_qualifier": "",
     "exam_fee": {
-      "fee": null,
+      "fee": 600.0,
       "fee_max": null,
       "qualifier": "",
-      "display": "",
-      "from_tariff": false
+      "display": "600 €",
+      "from_tariff": true
     },
     "city": "Kaiserslautern",
     "street": "Am Altenhof 15",
@@ -93831,42 +93867,6 @@
     "longitude": 7.7687411,
     "availability": "unknown",
     "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-teile-iii-iv-51,0,coursedetail.html?id=109016&search-onr=51&img=4"
-  },
-  {
-    "chamber_slug": "hwk-pfalz",
-    "chamber_name": "HWK der Pfalz",
-    "chamber_region": "Rheinland-Pfalz",
-    "trade_slug": "im-kraftfahrzeugtechniker-handerk",
-    "trade_name": "im Kraftfahrzeugtechniker-Handerk -",
-    "title": "im Kraftfahrzeugtechniker-Handerk - (Teil II)",
-    "parts": [
-      2
-    ],
-    "format": "part_time",
-    "format_display": "Teilzeit",
-    "teaching_mode": "presence",
-    "start_date": "2028-08-25",
-    "end_date": "2029-12-15",
-    "start_date_note": "",
-    "duration_hours": 620,
-    "course_fee": 4000.0,
-    "course_fee_display": "4.000 €",
-    "exam_fee_scraped": 600.0,
-    "exam_fee_qualifier": "",
-    "exam_fee": {
-      "fee": 600.0,
-      "fee_max": null,
-      "qualifier": "",
-      "display": "600 €",
-      "from_tariff": false
-    },
-    "city": "Kaiserslautern",
-    "street": "Am Altenhof 15",
-    "zip_code": "67655",
-    "latitude": 49.444007,
-    "longitude": 7.7687411,
-    "availability": "available",
-    "source_url": "https://www.hwk-pfalz.de/kurse/meistervorbereitung-im-kraftfahrzeugtechniker-handerk-teil-ii-51,0,coursedetail.html?id=107662&search-onr=51&img=19"
   },
   {
     "chamber_slug": "hwk-potsdam",
