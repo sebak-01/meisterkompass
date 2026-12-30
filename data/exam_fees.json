@@ -3751,18 +3751,6 @@
           "qualifier": ""
         }
       },
-      "kfz-techniker": {
-        "1": {
-          "fee": 615.0,
-          "fee_max": null,
-          "qualifier": ""
-        },
-        "2": {
-          "fee": 515.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
       "maler-und-lackierer": {
         "1,2": {
           "fee": 1130.0,
@@ -3771,20 +3759,6 @@
         }
       },
       "maurer-und-betonbauer": {
-        "1,2": {
-          "fee": 1130.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
-      "metallbauer": {
-        "1,2": {
-          "fee": 1130.0,
-          "fee_max": null,
-          "qualifier": ""
-        }
-      },
-      "tischler": {
         "1,2": {
           "fee": 1130.0,
           "fee_max": null,
