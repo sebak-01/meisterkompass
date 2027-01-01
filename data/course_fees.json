@@ -678,17 +678,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "tischler",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9975.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-muenster",
     "trade_slug": "friseur",
     "parts": [
@@ -1012,16 +1001,6 @@
     "is_generic": true
   },
   {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "elektrotechniker",
-    "parts": [
-      2
-    ],
-    "fee": 6150.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
     "chamber_slug": "hwk-ulm",
     "trade_slug": "allgemein-teil-iii-iv",
     "parts": [
@@ -1254,16 +1233,6 @@
     "fee": 2330.0,
     "exam_fee_scraped": null,
     "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "kfz-techniker",
-    "parts": [
-      2
-    ],
-    "fee": 3990.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
   },
   {
     "chamber_slug": "hwk-kassel",
@@ -2165,6 +2134,17 @@
     "is_generic": false
   },
   {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "tischler",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9612.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
     "chamber_slug": "hwk-konstanz",
     "trade_slug": "tischler",
     "parts": [
@@ -2623,17 +2603,6 @@
       2
     ],
     "fee": 12785.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "elektrotechniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 9750.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -3899,17 +3868,6 @@
     "fee": 2090.0,
     "exam_fee_scraped": 400.0,
     "is_generic": true
-  },
-  {
-    "chamber_slug": "hwk-kassel",
-    "trade_slug": "land-und-baumaschinenmechatroniker",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 11000.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
   },
   {
     "chamber_slug": "hwk-konstanz",
@@ -6980,7 +6938,7 @@
       1,
       2
     ],
-    "fee": 9990.0,
+    "fee": 10745.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -6991,7 +6949,7 @@
       1,
       2
     ],
-    "fee": 9925.0,
+    "fee": 10475.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7002,7 +6960,7 @@
       1,
       2
     ],
-    "fee": 6390.0,
+    "fee": 6825.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7045,7 +7003,7 @@
       1,
       2
     ],
-    "fee": 9990.0,
+    "fee": 10745.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7055,7 +7013,7 @@
     "parts": [
       1
     ],
-    "fee": 9450.0,
+    "fee": 9800.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7066,7 +7024,7 @@
       1,
       2
     ],
-    "fee": 9950.0,
+    "fee": 10880.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7077,7 +7035,7 @@
       1,
       2
     ],
-    "fee": 9945.0,
+    "fee": 10669.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7121,17 +7079,6 @@
       2
     ],
     "fee": 13744.0,
-    "exam_fee_scraped": null,
-    "is_generic": false
-  },
-  {
-    "chamber_slug": "hwk-niederbayern-oberpfalz",
-    "trade_slug": "installateur-und-heizungsbauer",
-    "parts": [
-      1,
-      2
-    ],
-    "fee": 7490.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7305,6 +7252,17 @@
       2
     ],
     "fee": 4090.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-niederbayern-oberpfalz",
+    "trade_slug": "installateur-und-heizungsbauer",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 7490.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
@@ -7737,6 +7695,17 @@
       4
     ],
     "fee": 8100.0,
+    "exam_fee_scraped": null,
+    "is_generic": false
+  },
+  {
+    "chamber_slug": "hwk-kassel",
+    "trade_slug": "elektrotechniker",
+    "parts": [
+      1,
+      2
+    ],
+    "fee": 9500.0,
     "exam_fee_scraped": null,
     "is_generic": false
   },
